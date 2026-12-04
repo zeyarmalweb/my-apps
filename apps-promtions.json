@@ -1,9 +1,9 @@
   {
     "enabled": true,
-    "admobEnabled": true,
+    "admobEnabled": false,
     "admobAppOpenEnabled": false,
     "bannerEnabled": true,
-    "interstitialEnabled": false,
+    "interstitialEnabled": true,
     "rewardedEnabled": true,
     "appOpenEnabled": true,
     "showcaseEnabled": true,
