@@ -2,7 +2,7 @@
     "enabled": true,
     "admobEnabled": false,
     "admobAppOpenEnabled": false,
-    "bannerEnabled": false,
+    "bannerEnabled": true,
     "interstitialEnabled": true,
     "rewardedEnabled": true,
     "appOpenEnabled": true,
