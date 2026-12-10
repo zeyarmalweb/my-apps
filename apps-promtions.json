@@ -380,8 +380,7 @@
         "videoOpenMode": "external",
         "ctaText": "Install App",
         "priority": 67
-      }
-      ,
+      },
       {
         "id": "Quran-mp3-offline-mode",
         "enabled": true,
@@ -398,6 +397,23 @@
         "videoOpenMode": "external",
         "ctaText": "Install App",
         "priority": 66
+      },
+      {
+        "id": "mp3-quran-urdu",
+        "enabled": true,
+        "title": "Quran Urdu MP3 - قرآن اردو",
+        "description": "Listen to all 114 Surahs of the Holy Quran with Urdu Translation anytime, anywhere, for free with Quran Urdu MP3 – قرآن اردو. Download now and stay connected with the Holy Quran!",
+        "format": "image",
+        "placement": "all",
+        "imageUrl": "https://play-lh.googleusercontent.com/DD1BYL7v7XA5ZkjW9lLVu8Isrr6CMe2tFFxBL0v83W7x-wkVwDueO_5Fxqz5uxnwN4GnwF6BCzDu0WSzIwYz4mQ=w1024-h500-rw",
+        "videoUrl": "",
+        "androidUrl": "https://play.google.com/store/apps/details?id=com.quran.kareem.urdu.transalation",
+        "iosUrl": "https://apps.apple.com/us/app/quran-urdu-mp3-%D9%82%D8%B1%D8%A2%D9%86-%D8%A7%D8%B1%D8%AF%D9%88/id6758909318",
+        "linkUrl": "",
+        "linkMode": "inApp",
+        "videoOpenMode": "external",
+        "ctaText": "Install App",
+        "priority": 65
       }
       
     ],
