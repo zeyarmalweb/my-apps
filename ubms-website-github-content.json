@@ -65,7 +65,7 @@
       },
       {
         "id": "ubms-playlist-04",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Playlist 04",
           "ps": "د UBMS پلیلېست 04",
@@ -80,7 +80,7 @@
       },
       {
         "id": "ubms-playlist-05",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Playlist 05",
           "ps": "د UBMS پلیلېست 05",
@@ -95,7 +95,7 @@
       },
       {
         "id": "ubms-playlist-06",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Playlist 06",
           "ps": "د UBMS پلیلېست 06",
@@ -110,7 +110,7 @@
       },
       {
         "id": "ubms-playlist-07",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Playlist 07",
           "ps": "د UBMS پلیلېست 07",
@@ -125,7 +125,7 @@
       },
       {
         "id": "ubms-playlist-08",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Playlist 08",
           "ps": "د UBMS پلیلېست 08",
@@ -140,7 +140,7 @@
       },
       {
         "id": "ubms-playlist-09",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Playlist 09",
           "ps": "د UBMS پلیلېست 09",
@@ -202,7 +202,7 @@
       },
       {
         "id": "tutorial-04",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 04",
           "ps": "د UBMS ویډیويي لارښود 04",
@@ -217,7 +217,7 @@
       },
       {
         "id": "tutorial-05",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 05",
           "ps": "د UBMS ویډیويي لارښود 05",
@@ -232,7 +232,7 @@
       },
       {
         "id": "tutorial-06",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 06",
           "ps": "د UBMS ویډیويي لارښود 06",
@@ -247,7 +247,7 @@
       },
       {
         "id": "tutorial-07",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 07",
           "ps": "د UBMS ویډیويي لارښود 07",
@@ -262,7 +262,7 @@
       },
       {
         "id": "tutorial-08",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 08",
           "ps": "د UBMS ویډیويي لارښود 08",
@@ -277,7 +277,7 @@
       },
       {
         "id": "tutorial-09",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 09",
           "ps": "د UBMS ویډیويي لارښود 09",
@@ -292,7 +292,7 @@
       },
       {
         "id": "tutorial-10",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 10",
           "ps": "د UBMS ویډیويي لارښود 10",
@@ -307,7 +307,7 @@
       },
       {
         "id": "tutorial-11",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 11",
           "ps": "د UBMS ویډیويي لارښود 11",
@@ -322,7 +322,7 @@
       },
       {
         "id": "tutorial-12",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 12",
           "ps": "د UBMS ویډیويي لارښود 12",
@@ -337,7 +337,7 @@
       },
       {
         "id": "tutorial-13",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 13",
           "ps": "د UBMS ویډیويي لارښود 13",
@@ -352,7 +352,7 @@
       },
       {
         "id": "tutorial-14",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 14",
           "ps": "د UBMS ویډیويي لارښود 14",
@@ -367,7 +367,7 @@
       },
       {
         "id": "tutorial-15",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 15",
           "ps": "د UBMS ویډیويي لارښود 15",
@@ -382,7 +382,7 @@
       },
       {
         "id": "tutorial-16",
-        "enabled": false,
+        "enabled": true,
         "title": {
           "en": "UBMS Video Tutorial 16",
           "ps": "د UBMS ویډیويي لارښود 16",
