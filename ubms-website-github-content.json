@@ -21,35 +21,47 @@
       {
         "id": "ubms-first-playlist",
         "enabled": true,
-        "title": "UBMS System Guide",
-        "description": "Complete video lessons",
-        "url": "https://www.youtube.com/watch?v=jqxz7QvdWk8&list=PLjVLYmrlmjGfGLShoW0vVX_tcyT8u1Y3E",
-        "titleFa": "راهنمای کامل سیستم UBMS",
-        "titlePs": "د UBMS بشپړ سیسټم لارښود",
-        "descriptionFa": "درس‌های کامل ویدیویی سیستم UBMS",
-        "descriptionPs": "د UBMS سیسټم بشپړ ویډیويي درسونه"
+        "title": {
+          "en": "UBMS System Guide",
+          "ps": "د UBMS بشپړ سیسټم لارښود",
+          "fa": "راهنمای کامل سیستم UBMS"
+        },
+        "description": {
+          "en": "Complete video lessons",
+          "ps": "د UBMS سیسټم بشپړ ویډیويي درسونه",
+          "fa": "درس‌های کامل ویدیویی سیستم UBMS"
+        },
+        "url": "https://www.youtube.com/watch?v=jqxz7QvdWk8&list=PLjVLYmrlmjGfGLShoW0vVX_tcyT8u1Y3E"
       },
       {
         "id": "ubms-second-playlist",
         "enabled": true,
-        "title": "Second Playlist",
-        "description": "Add your playlist here",
-        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO",
-        "titleFa": "فهرست پخش دوم",
-        "titlePs": "دویم پلیلېست",
-        "descriptionFa": "فهرست پخش خود را اینجا اضافه کنید",
-        "descriptionPs": "خپل پلیلېست دلته اضافه کړئ"
+        "title": {
+          "en": "Second Playlist",
+          "ps": "دویم پلیلېست",
+          "fa": "فهرست پخش دوم"
+        },
+        "description": {
+          "en": "Add your playlist here",
+          "ps": "خپل پلیلېست دلته اضافه کړئ",
+          "fa": "فهرست پخش خود را اینجا اضافه کنید"
+        },
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       },
       {
         "id": "ubms-third-playlist",
         "enabled": true,
-        "title": "Third Playlist",
-        "description": "Add your videos here",
-        "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
-        "titleFa": "فهرست پخش سوم",
-        "titlePs": "درېیم پلیلېست",
-        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
-        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+        "title": {
+          "en": "Third Playlist",
+          "ps": "درېیم پلیلېست",
+          "fa": "فهرست پخش سوم"
+        },
+        "description": {
+          "en": "Add your videos here",
+          "ps": "د دې پلیلېست ویډیوګانې وګورئ",
+          "fa": "ویدیوهای این فهرست پخش را مشاهده کنید"
+        },
+        "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n"
       },
       {
         "id": "ubms-playlist-04",
@@ -64,7 +76,7 @@
           "ps": "د یوټیوب پلیلېست لینک اضافه کړئ او دا پلیلېست فعال کړئ.",
           "fa": "لینک فهرست پخش یوتیوب را اضافه کنید و این فهرست را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       },
       {
         "id": "ubms-playlist-05",
@@ -79,7 +91,7 @@
           "ps": "د یوټیوب پلیلېست لینک اضافه کړئ او دا پلیلېست فعال کړئ.",
           "fa": "لینک فهرست پخش یوتیوب را اضافه کنید و این فهرست را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       },
       {
         "id": "ubms-playlist-06",
@@ -94,7 +106,7 @@
           "ps": "د یوټیوب پلیلېست لینک اضافه کړئ او دا پلیلېست فعال کړئ.",
           "fa": "لینک فهرست پخش یوتیوب را اضافه کنید و این فهرست را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       },
       {
         "id": "ubms-playlist-07",
@@ -109,7 +121,7 @@
           "ps": "د یوټیوب پلیلېست لینک اضافه کړئ او دا پلیلېست فعال کړئ.",
           "fa": "لینک فهرست پخش یوتیوب را اضافه کنید و این فهرست را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       },
       {
         "id": "ubms-playlist-08",
@@ -124,7 +136,7 @@
           "ps": "د یوټیوب پلیلېست لینک اضافه کړئ او دا پلیلېست فعال کړئ.",
           "fa": "لینک فهرست پخش یوتیوب را اضافه کنید و این فهرست را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       },
       {
         "id": "ubms-playlist-09",
@@ -139,7 +151,7 @@
           "ps": "د یوټیوب پلیلېست لینک اضافه کړئ او دا پلیلېست فعال کړئ.",
           "fa": "لینک فهرست پخش یوتیوب را اضافه کنید و این فهرست را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       }
     ],
     "videos": [
@@ -201,7 +213,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-05",
@@ -216,7 +228,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-06",
@@ -231,7 +243,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-07",
@@ -246,7 +258,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-08",
@@ -261,7 +273,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-09",
@@ -276,7 +288,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-10",
@@ -291,7 +303,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-11",
@@ -306,7 +318,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-12",
@@ -321,7 +333,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-13",
@@ -336,7 +348,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-14",
@@ -351,7 +363,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-15",
@@ -366,7 +378,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-16",
@@ -381,7 +393,7 @@
           "ps": "د یوټیوب ویډیو لینک اضافه کړئ او دا لارښود فعال کړئ.",
           "fa": "لینک ویدیوی یوتیوب را اضافه کنید و این آموزش را فعال نمایید."
         },
-        "url": ""
+        "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       }
     ],
     "sections": {
