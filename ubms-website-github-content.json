@@ -16,85 +16,85 @@
     "windows": "https://apps.microsoft.com/detail/9n1f85v9t8bn?hl=en-US&gl=AF",
     "macos": "https://apps.apple.com/us/app/windows-app/id1295203466?mt=12"
   },
+  {
   "guide": {
     "playlists": [
       {
         "id": "ubms-first-playlist",
         "enabled": true,
-        "title": "UBMS System Guide",
-        "description": "Complete video lessons",
+        "title": "UBMS Complete System Training",
+        "description": "Explore the complete UBMS system through structured video lessons and practical demonstrations.",
         "url": "https://www.youtube.com/watch?v=jqxz7QvdWk8&list=PLjVLYmrlmjGfGLShoW0vVX_tcyT8u1Y3E",
-        "titleFa": "راهنمای کامل سیستم UBMS",
-        "titlePs": "د UBMS بشپړ سیسټم لارښود",
-        "descriptionFa": "درس‌های کامل ویدیویی سیستم UBMS",
-        "descriptionPs": "د UBMS سیسټم بشپړ ویډیويي درسونه"
+        "titleFa": "آموزش جامع سیستم UBMS",
+        "titlePs": "د UBMS بشپړ سیسټم روزنه",
+        "descriptionFa": "سیستم UBMS را از طریق درس‌های ویدیویی منظم و آموزش‌های عملی به‌صورت کامل فرا بگیرید.",
+        "descriptionPs": "د منظم ویډیويي درسونو او عملي لارښوونو له لارې د UBMS سیسټم په بشپړه توګه زده کړئ."
       },
       {
         "id": "ubms-second-playlist",
         "enabled": true,
-        "title": "Second Playlist",
-        "description": "Add your playlist here",
+        "title": "Getting Started with UBMS",
+        "description": "Learn the essential steps to get started, navigate the system, and prepare your business workspace.",
         "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO",
-        "titleFa": "فهرست پخش دوم",
-        "titlePs": "دویم پلیلېست",
-        "descriptionFa": "فهرست پخش خود را اینجا اضافه کنید",
-        "descriptionPs": "خپل پلیلېست دلته اضافه کړئ"
+        "titleFa": "آغاز کار با سیستم UBMS",
+        "titlePs": "د UBMS سیسټم د کار پیل",
+        "descriptionFa": "مراحل اولیه کار، آشنایی با محیط سیستم و آماده‌سازی فضای کاری کسب‌وکار خود را یاد بگیرید.",
+        "descriptionPs": "د کار لومړني ګامونه، د سیسټم پېژندنه او د خپل کاروباري چاپېریال چمتو کول زده کړئ."
       },
       {
         "id": "ubms-third-playlist",
         "enabled": true,
-        "title": "Third Playlist",
-        "description": "Add your videos here",
+        "title": "Sales & Customer Management",
+        "description": "Discover how to manage sales transactions, customer information, invoices, and daily sales activities.",
         "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
-        "titleFa": "فهرست پخش سوم",
-        "titlePs": "درېیم پلیلېست",
-        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
-        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
-      }
-      ,
+        "titleFa": "مدیریت فروش و مشتریان",
+        "titlePs": "د پلور او پېرودونکو مدیریت",
+        "descriptionFa": "نحوه مدیریت معاملات فروش، اطلاعات مشتریان، فاکتورها و فعالیت‌های روزانه فروش را بیاموزید.",
+        "descriptionPs": "د پلور معاملې، د پېرودونکو معلومات، بلونه او ورځني پلوریز فعالیتونه مدیریت کول زده کړئ."
+      },
       {
         "id": "ubms-fourth-playlist",
         "enabled": true,
-        "title": "forth Playlist",
-        "description": "Add your videos here",
+        "title": "Products & Inventory Management",
+        "description": "Learn how to organize products, manage stock levels, and monitor inventory movements efficiently.",
         "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
-        "titleFa": "فهرست پخش سوم",
-        "titlePs": "درېیم پلیلېست",
-        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
-        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+        "titleFa": "مدیریت محصولات و موجودی",
+        "titlePs": "د توکو او زېرمو مدیریت",
+        "descriptionFa": "نحوه تنظیم محصولات، مدیریت سطح موجودی و پیگیری تغییرات زرمې را به‌صورت مؤثر یاد بگیرید.",
+        "descriptionPs": "د توکو تنظیمول، د زېرمو اداره کول او د زېرمو د بدلونونو څارنه په اغېزمن ډول زده کړئ."
       },
       {
         "id": "ubms-fifth-playlist",
         "enabled": true,
-        "title": "fifth Playlist",
-        "description": "Add your videos here",
+        "title": "Purchasing & Supplier Management",
+        "description": "Explore purchasing workflows, supplier records, purchase transactions, and procurement management.",
         "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
-        "titleFa": "فهرست پخش سوم",
-        "titlePs": "درېیم پلیلېست",
-        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
-        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+        "titleFa": "مدیریت خریداری و تأمین‌کنندگان",
+        "titlePs": "د پېرودنو او عرضه‌کوونکو مدیریت",
+        "descriptionFa": "روند خریداری، ثبت اطلاعات تأمین‌کنندگان، معاملات خرید و مدیریت تدارکات را فرا بگیرید.",
+        "descriptionPs": "د پېرودلو بهیر، د عرضه‌کوونکو معلومات، د پېرود معاملې او د تدارکاتو مدیریت زده کړئ."
       },
       {
         "id": "ubms-sixth-playlist",
         "enabled": true,
-        "title": "sixth Playlist",
-        "description": "Add your videos here",
+        "title": "Finance & Expense Management",
+        "description": "Understand financial transactions, payments, expenses, account records, and business cash flow.",
         "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
-        "titleFa": "فهرست پخش سوم",
-        "titlePs": "درېیم پلیلېست",
-        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
-        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+        "titleFa": "مدیریت امور مالی و مصارف",
+        "titlePs": "د مالي چارو او لګښتونو مدیریت",
+        "descriptionFa": "معاملات مالی، پرداخت‌ها، مصارف، سوابق حساب‌ها و جریان نقدی کسب‌وکار را بهتر مدیریت کنید.",
+        "descriptionPs": "مالي معاملې، تادیات، لګښتونه، د حسابونو ریکارډونه او د کاروبار نغدي جریان په ښه ډول مدیریت کړئ."
       },
       {
         "id": "ubms-seventh-playlist",
         "enabled": true,
-        "title": "seventh Playlist",
-        "description": "Add your videos here",
+        "title": "Business Reports & Performance Analysis",
+        "description": "Explore business reports, review financial performance, and gain insights into your business operations.",
         "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
-        "titleFa": "فهرست پخش سوم",
-        "titlePs": "درېیم پلیلېست",
-        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
-        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+        "titleFa": "گزارش‌ها و تحلیل عملکرد کسب‌وکار",
+        "titlePs": "د سوداګرۍ راپورونه او د فعالیت ارزونه",
+        "descriptionFa": "گزارش‌های کسب‌وکار را بررسی کنید، عملکرد مالی را ارزیابی نمایید و از فعالیت‌های خود آگاهی بیشتری به دست آورید.",
+        "descriptionPs": "د سوداګرۍ راپورونه وګورئ، مالي فعالیتونه وارزوئ او د خپلو کاري چارو په اړه ښه معلومات ترلاسه کړئ."
       }
     ],
     "videos": [
@@ -102,14 +102,14 @@
         "id": "tutorial-01",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 01",
-          "ps": "د UBMS ویډیويي لارښود 01",
-          "fa": "آموزش ویدیویی UBMS شماره 01"
+          "en": "UBMS Fundamentals: System Overview",
+          "ps": "د UBMS بنسټیز معلومات: د سیسټم پېژندنه",
+          "fa": "مبانی UBMS: معرفی سیستم"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Get familiar with UBMS, its main modules, and the essential features of the business management platform.",
+          "ps": "د UBMS سیسټم، مهمو برخو او د سوداګرۍ مدیریت د بنسټیزو ځانګړتیاوو سره بلد شئ.",
+          "fa": "با سیستم UBMS، بخش‌های اصلی و امکانات اساسی این پلتفرم مدیریت کسب‌وکار آشنا شوید."
         },
         "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
@@ -117,14 +117,14 @@
         "id": "tutorial-02",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 02",
-          "ps": "د UBMS ویډیويي لارښود 02",
-          "fa": "آموزش ویدیویی UBMS شماره 02"
+          "en": "UBMS Workspace: Setup & Navigation",
+          "ps": "د UBMS کاري چاپېریال: تنظیمات او لارښوونه",
+          "fa": "محیط کاری UBMS: تنظیمات و راهنمای استفاده"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Discover the system interface, understand its navigation, and learn how to work with the main sections.",
+          "ps": "د سیسټم له انٹرفېس سره بلد شئ، د برخو ترمنځ تګ راتګ او د مهمو برخو کارول زده کړئ.",
+          "fa": "با محیط سیستم آشنا شوید، نحوه استفاده از بخش‌های مختلف و امکانات اصلی آن را یاد بگیرید."
         },
         "url": "https://www.youtube.com/watch?v=aaj8EyvncPs"
       },
@@ -132,14 +132,14 @@
         "id": "tutorial-03",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 03",
-          "ps": "د UBMS ویډیويي لارښود 03",
-          "fa": "آموزش ویدیویی UBMS شماره 03"
+          "en": "UBMS Daily Operations: Practical Guide",
+          "ps": "د UBMS ورځني فعالیتونه: عملي لارښود",
+          "fa": "فعالیت‌های روزانه UBMS: راهنمای عملی"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Learn about everyday business workflows and understand how different operations are organized within UBMS.",
+          "ps": "د ورځنیو سوداګریزو چارو او په UBMS کې د بېلابېلو فعالیتونو د تنظیمولو څرنګوالی زده کړئ.",
+          "fa": "با روندهای روزمره کسب‌وکار و نحوه سازمان‌دهی فعالیت‌های مختلف در سیستم UBMS آشنا شوید."
         },
         "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
       },
@@ -147,14 +147,14 @@
         "id": "tutorial-04",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 04",
-          "ps": "د UBMS ویډیويي لارښود 03",
-          "fa": "آموزش ویدیویی UBMS شماره 03"
+          "en": "UBMS Sales Workflow: Transactions & Invoices",
+          "ps": "د UBMS د پلور بهیر: معاملې او بلونه",
+          "fa": "روند فروش در UBMS: معاملات و فاکتورها"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Explore the sales workflow and learn about recording transactions, managing invoices, and reviewing sales activities.",
+          "ps": "د پلور بهیر وپېژنئ او د معاملاتو ثبتول، د بلونو مدیریت او د پلور فعالیتونو څارنه زده کړئ.",
+          "fa": "روند فروش را بررسی کنید و ثبت معاملات، مدیریت فاکتورها و پیگیری فعالیت‌های فروش را بیاموزید."
         },
         "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
       },
@@ -162,14 +162,14 @@
         "id": "tutorial-05",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 05",
-          "ps": "د UBMS ویډیويي لارښود 03",
-          "fa": "آموزش ویدیویی UBMS شماره 03"
+          "en": "UBMS Inventory Workflow: Products & Stock",
+          "ps": "د UBMS د زېرمو بهیر: توکي او موجودي",
+          "fa": "روند مدیریت موجودی در UBMS: محصولات و انبار"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Understand product organization, stock management, inventory records, and stock movement tracking.",
+          "ps": "د توکو تنظیم، د زېرمو مدیریت، د موجودۍ ریکارډونه او د زېرمو د بدلونونو څارنه زده کړئ.",
+          "fa": "تنظیم محصولات، مدیریت موجودی، ثبت اطلاعات انبار و پیگیری تغییرات موجودی را فرا بگیرید."
         },
         "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
       },
@@ -177,14 +177,14 @@
         "id": "tutorial-06",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 06",
-          "ps": "د UBMS ویډیويي لارښود 06",
-          "fa": "آموزش ویدیویی UBMS شماره 06"
+          "en": "UBMS Business Insights: Reports & Financial Review",
+          "ps": "د UBMS سوداګریز معلومات: راپورونه او مالي ارزونه",
+          "fa": "تحلیل کسب‌وکار در UBMS: گزارش‌ها و بررسی مالی"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Learn how business reports help you review financial information and better understand operational performance.",
+          "ps": "زده کړئ چې سوداګریز راپورونه څنګه د مالي معلوماتو او کاري فعالیتونو په ارزونه کې مرسته کوي.",
+          "fa": "یاد بگیرید چگونه گزارش‌های کسب‌وکار به بررسی اطلاعات مالی و ارزیابی بهتر عملکرد عملیاتی کمک می‌کنند."
         },
         "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
       }
