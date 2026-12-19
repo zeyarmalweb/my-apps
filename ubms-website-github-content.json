@@ -30,22 +30,22 @@
         "enabled": false,
         "title": "Second Playlist",
         "description": "Add your playlist here",
-        "url": "https://www.youtube.com/playlist?list=REPLACE_WITH_PLAYLIST_ID"
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
       }
     ],
     "videos": [
       {
         "id": "tutorial-01",
         "enabled": true,
-        "title": "",
-        "description": "",
+        "title": "first video",
+        "description": "first video details",
         "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-02",
         "enabled": true,
-        "title": "",
-        "description": "",
+        "title": "second video",
+        "description": "second video details",
         "url": "https://www.youtube.com/watch?v=aaj8EyvncPs"
       }
     ]
