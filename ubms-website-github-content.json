@@ -23,32 +23,83 @@
         "enabled": true,
         "title": "UBMS System Guide",
         "description": "Complete video lessons",
-        "url": "https://www.youtube.com/watch?v=jqxz7QvdWk8&list=PLjVLYmrlmjGfGLShoW0vVX_tcyT8u1Y3E"
+        "url": "https://www.youtube.com/watch?v=jqxz7QvdWk8&list=PLjVLYmrlmjGfGLShoW0vVX_tcyT8u1Y3E",
+        "titleFa": "راهنمای کامل سیستم UBMS",
+        "titlePs": "د UBMS بشپړ سیسټم لارښود",
+        "descriptionFa": "درس‌های کامل ویدیویی سیستم UBMS",
+        "descriptionPs": "د UBMS سیسټم بشپړ ویډیويي درسونه"
       },
       {
         "id": "ubms-second-playlist",
         "enabled": false,
         "title": "Second Playlist",
         "description": "Add your playlist here",
-        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO"
+        "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO",
+        "titleFa": "فهرست پخش دوم",
+        "titlePs": "دویم پلیلېست",
+        "descriptionFa": "فهرست پخش خود را اینجا اضافه کنید",
+        "descriptionPs": "خپل پلیلېست دلته اضافه کړئ"
       }
     ],
     "videos": [
       {
         "id": "tutorial-01",
         "enabled": true,
-        "title": "first video",
-        "description": "first video details",
+         "title": {
+          "en": "UBMS Video Tutorial 01",
+          "ps": "د UBMS ویډیويي لارښود 01",
+          "fa": "آموزش ویدیویی UBMS شماره 01"
+        },
+        "description": {
+          "en": "Watch this individual tutorial in the UBMS System Guide.",
+          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+        },
         "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
       {
         "id": "tutorial-02",
         "enabled": true,
-        "title": "second video",
-        "description": "second video details",
+        "title": {
+          "en": "UBMS Video Tutorial 02",
+          "ps": "د UBMS ویډیويي لارښود 02",
+          "fa": "آموزش ویدیویی UBMS شماره 02"
+        },
+        "description": {
+          "en": "Watch this individual tutorial in the UBMS System Guide.",
+          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+        },
         "url": "https://www.youtube.com/watch?v=aaj8EyvncPs"
       }
     ]
+  },
+  "sections": {
+      "playlists": {
+        "title": {
+          "en": "System Guide Playlists",
+          "fa": "فهرست‌های پخش راهنمای سیستم",
+          "ps": "د سیسټم لارښود پلیلېستونه"
+        },
+        "description": {
+          "en": "Explore complete UBMS video courses and step-by-step playlist lessons.",
+          "fa": "دوره‌های کامل ویدیویی UBMS و آموزش‌های گام‌به‌گام را در فهرست‌های پخش مشاهده کنید.",
+          "ps": "د UBMS بشپړ ویډیويي کورسونه او ګام په ګام درسونه په پلیلېستونو کې وګورئ."
+        }
+      },
+      "videos": {
+        "title": {
+          "en": "Individual Video Tutorials",
+          "fa": "آموزش‌های ویدیویی جداگانه",
+          "ps": "جلا جلا ویډیويي لارښوونې"
+        },
+        "description": {
+          "en": "Browse individual lessons, search by topic, and watch exactly what you need.",
+          "fa": "آموزش‌های جداگانه را ببینید، بر اساس موضوع جستجو کنید و ویدیوی مورد نیازتان را تماشا کنید.",
+          "ps": "جلا درسونه وګورئ، د موضوع له مخې لټون وکړئ او خپلې اړینې ویډیوګانې پلی کړئ."
+        }
+      }
+    }
   },
   "translations": {
     "en": {
