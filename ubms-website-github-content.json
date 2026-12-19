@@ -31,7 +31,7 @@
       },
       {
         "id": "ubms-second-playlist",
-        "enabled": false,
+        "enabled": true,
         "title": "Second Playlist",
         "description": "Add your playlist here",
         "url": "https://www.youtube.com/watch?v=Rz6SMgKrSYE&list=PL0eyrZgxdwhy7Woo2VRRDMmTXXYT_iaYO",
@@ -39,25 +39,24 @@
         "titlePs": "دویم پلیلېست",
         "descriptionFa": "فهرست پخش خود را اینجا اضافه کنید",
         "descriptionPs": "خپل پلیلېست دلته اضافه کړئ"
-      }
-      ,
+      },
       {
         "id": "ubms-third-playlist",
-        "enabled": false,
-        "title": "third Playlist",
+        "enabled": true,
+        "title": "Third Playlist",
         "description": "Add your videos here",
         "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
-        "titleFa": "فهرست پخش دوم",
-        "titlePs": "دویم پلیلېست",
-        "descriptionFa": "فهرست پخش خود را اینجا اضافه کنید",
-        "descriptionPs": "خپل پلیلېست دلته اضافه کړئ"
+        "titleFa": "فهرست پخش سوم",
+        "titlePs": "درېیم پلیلېست",
+        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
+        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
       }
     ],
     "videos": [
       {
         "id": "tutorial-01",
         "enabled": true,
-         "title": {
+        "title": {
           "en": "UBMS Video Tutorial 01",
           "ps": "د UBMS ویډیويي لارښود 01",
           "fa": "آموزش ویدیویی UBMS شماره 01"
@@ -99,9 +98,8 @@
         },
         "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
       }
-    ]
-  },
-  "sections": {
+    ],
+    "sections": {
       "playlists": {
         "title": {
           "en": "System Guide Playlists test",
