@@ -4,12 +4,19 @@
     "companyName": "UB-SYSTEM",
     "logoUrl": "https://play-lh.googleusercontent.com/GtKFl3vJWFZ_EbBrOhFjHSMlawFX5Vo4p1vFqH69HwCWFYeg7_okE7Ez2PUwPENpyaI0Taubat8aXEVt78gPTw=w480-h960-rw",
     "overviewImageUrl": "https://play-lh.googleusercontent.com/VfnTE0-vixvrXm3DOY2FgoKw49u9IE5QouVLlh4nz9vWQlP0oDWY916g4z8BjzVqZjl31QVOukNoi9v5dtEunA=w1024-h500-rw",
-    "siteTitle": "UB-SYSTEM | Business Management"
+    "siteTitle": "UB-SYSTEM | Business Management",
+    "platformIconUrls": {
+      "windows": "https://www.google.com/s2/favicons?domain=apps.microsoft.com&sz=128",
+      "macos": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
+      "android": "https://www.google.com/s2/favicons?domain=play.google.com&sz=128",
+      "ios": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128"
+    }
   },
   "contact": {
     "email": "shiraghaappstore@gmail.com",
     "phone": "0781377306",
-    "whatsapp": "0749337531"
+    "whatsapp": "0749337531",
+    "whatsappIconUrl": "https://www.google.com/s2/favicons?domain=whatsapp.com&sz=128"
   },
   "downloads": {
     "android": "https://play.google.com/store/apps/details?id=com.musicplayer.mp3player.songsplayer",
@@ -400,9 +407,9 @@
     "sections": {
       "playlists": {
         "title": {
-          "en": "System Guide Playlists",
-          "fa": "فهرست‌های پخش راهنمای سیستم",
-          "ps": "د سیسټم لارښود پلیلېستونه"
+          "en": "System Guide Playlists test",
+          "fa": "فهرست‌های پخش راهنمای سیستم امتحان",
+          "ps": "د سیسټم لارښود پلیلېستونه امتحانی"
         },
         "description": {
           "en": "Explore complete UBMS video courses and step-by-step playlist lessons.",
@@ -426,7 +433,7 @@
   },
   "translations": {
     "en": {
-      "email.title": "Email support",
+      "email.title": "Email support tested",
       "email.description": "Write to our support team. We will reply to the email address you provide.",
       "email.name": "Your name (optional)",
       "email.address": "Your email address",
@@ -568,7 +575,7 @@
       "downloads.comingSoon": "Coming soon"
     },
     "fa": {
-      "email.title": "پشتیبانی از طریق ایمیل",
+      "email.title": "امتحانی پشتیبانی از طریق ایمیل",
       "email.description": "پیام خود را به تیم پشتیبانی بفرستید. پاسخ را به ایمیل شما ارسال می‌کنیم.",
       "email.name": "نام شما (اختیاری)",
       "email.address": "آدرس ایمیل شما",
@@ -710,7 +717,7 @@
       "downloads.comingSoon": "به‌زودی"
     },
     "ps": {
-      "email.title": "شول د برېښنالیک ملاتړ",
+      "email.title": "امتحان شول د برېښنالیک ملاتړ",
       "email.description": "خپل پیغام د ملاتړ ټیم ته واستوئ. موږ به ستاسو برېښنالیک ته ځواب درکړو.",
       "email.name": "ستاسو نوم (اختیاري)",
       "email.address": "ستاسو برېښنالیک",
