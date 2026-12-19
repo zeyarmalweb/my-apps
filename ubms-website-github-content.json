@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "branding": {
-    "companyName": "UBMS",
-    "logoUrl": "",
-    "overviewImageUrl": ""
+    "companyName": "UB-SYSTEM",
+    "logoUrl": "https://play-lh.googleusercontent.com/GtKFl3vJWFZ_EbBrOhFjHSMlawFX5Vo4p1vFqH69HwCWFYeg7_okE7Ez2PUwPENpyaI0Taubat8aXEVt78gPTw=w480-h960-rw",
+    "overviewImageUrl": "https://play-lh.googleusercontent.com/VfnTE0-vixvrXm3DOY2FgoKw49u9IE5QouVLlh4nz9vWQlP0oDWY916g4z8BjzVqZjl31QVOukNoi9v5dtEunA=w1024-h500-rw"
   },
   "contact": {
     "email": "shiraghaappstore@gmail.com",
-    "phone": "",
-    "whatsapp": "+93749337531"
+    "phone": "0781377306",
+    "whatsapp": "0749337531"
   },
   "downloads": {
-    "android": "",
-    "ios": "",
-    "windows": "",
-    "macos": ""
+    "android": "https://play.google.com/store/apps/details?id=com.musicplayer.mp3player.songsplayer",
+    "ios": "https://apps.apple.com/us/app/mp3-player-offline-music/id6813101502",
+    "windows": "https://apps.microsoft.com/detail/9n1f85v9t8bn?hl=en-US&gl=AF",
+    "macos": "https://apps.apple.com/us/app/windows-app/id1295203466?mt=12"
   },
   "guide": {
     "playlists": [
