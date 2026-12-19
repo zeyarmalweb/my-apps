@@ -51,6 +51,51 @@
         "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
         "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
       }
+      ,
+      {
+        "id": "ubms-fourth-playlist",
+        "enabled": true,
+        "title": "forth Playlist",
+        "description": "Add your videos here",
+        "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
+        "titleFa": "فهرست پخش سوم",
+        "titlePs": "درېیم پلیلېست",
+        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
+        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+      },
+      {
+        "id": "ubms-fifth-playlist",
+        "enabled": true,
+        "title": "fifth Playlist",
+        "description": "Add your videos here",
+        "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
+        "titleFa": "فهرست پخش سوم",
+        "titlePs": "درېیم پلیلېست",
+        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
+        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+      },
+      {
+        "id": "ubms-sixth-playlist",
+        "enabled": true,
+        "title": "sixth Playlist",
+        "description": "Add your videos here",
+        "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
+        "titleFa": "فهرست پخش سوم",
+        "titlePs": "درېیم پلیلېست",
+        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
+        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+      },
+      {
+        "id": "ubms-seventh-playlist",
+        "enabled": true,
+        "title": "seventh Playlist",
+        "description": "Add your videos here",
+        "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
+        "titleFa": "فهرست پخش سوم",
+        "titlePs": "درېیم پلیلېست",
+        "descriptionFa": "ویدیوهای این فهرست پخش را مشاهده کنید",
+        "descriptionPs": "د دې پلیلېست ویډیوګانې وګورئ"
+      }
     ],
     "videos": [
       {
@@ -90,6 +135,51 @@
           "en": "UBMS Video Tutorial 03",
           "ps": "د UBMS ویډیويي لارښود 03",
           "fa": "آموزش ویدیویی UBMS شماره 03"
+        },
+        "description": {
+          "en": "Watch this individual tutorial in the UBMS System Guide.",
+          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+        },
+        "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
+      },
+      {
+        "id": "tutorial-04",
+        "enabled": true,
+        "title": {
+          "en": "UBMS Video Tutorial 04",
+          "ps": "د UBMS ویډیويي لارښود 03",
+          "fa": "آموزش ویدیویی UBMS شماره 03"
+        },
+        "description": {
+          "en": "Watch this individual tutorial in the UBMS System Guide.",
+          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+        },
+        "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
+      },
+      {
+        "id": "tutorial-05",
+        "enabled": true,
+        "title": {
+          "en": "UBMS Video Tutorial 05",
+          "ps": "د UBMS ویډیويي لارښود 03",
+          "fa": "آموزش ویدیویی UBMS شماره 03"
+        },
+        "description": {
+          "en": "Watch this individual tutorial in the UBMS System Guide.",
+          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+        },
+        "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
+      },
+      {
+        "id": "tutorial-06",
+        "enabled": true,
+        "title": {
+          "en": "UBMS Video Tutorial 06",
+          "ps": "د UBMS ویډیويي لارښود 06",
+          "fa": "آموزش ویدیویی UBMS شماره 06"
         },
         "description": {
           "en": "Watch this individual tutorial in the UBMS System Guide.",
@@ -197,7 +287,7 @@
       "header.support": "WhatsApp",
       "brand.subtitle": "BUSINESS MANAGEMENT",
       "hero.eyebrow": "BUSINESS MANAGEMENT, MADE SIMPLE",
-      "hero.title1": "Sales, stock & finance.",
+      "hero.title1": "Sales, stock & finance. Test",
       "hero.title2": "One clear platform.",
       "hero.body": "Manage sales, stock, purchases and finances in one clear workspace. UBMS helps you stay on top of daily operations, whether you're at your desk or on the move.",
       "hero.primary": "View downloads",
@@ -339,7 +429,7 @@
       "header.support": "واتساپ",
       "brand.subtitle": "مدیریت کسب‌وکار",
       "hero.eyebrow": "مدیریت کسب‌وکار، ساده و منظم",
-      "hero.title1": "فروش، موجودی و امور مالی.",
+      "hero.title1": "فروش، موجودی و امور مالی. tested",
       "hero.title2": "همه در یک سیستم منظم.",
       "hero.body": "فروش، موجودی، خرید و امور مالی را در یک محیط کاری روشن مدیریت کنید. UBMS به شما کمک می‌کند کارهای روزمره را در دفتر یا هنگام رفت‌وآمد منظم نگه دارید.",
       "hero.primary": "مشاهده دانلودها",
@@ -481,7 +571,7 @@
       "header.support": "واټساپ",
       "brand.subtitle": "د سوداګرۍ مدیریت",
       "hero.eyebrow": "د سوداګرۍ اسانه او منظم مدیریت",
-      "hero.title1": "پلور، زېرمه او مالي چارې.",
+      "hero.title1": "پلور، زېرمه او مالي چارې. testeds",
       "hero.title2": "ټول په یوه منظم سیستم کې.",
       "hero.body": "پلور، زېرمه، پېرود او مالي چارې په یوه روښانه کاري چاپېریال کې اداره کړئ. UBMS درسره مرسته کوي چې ورځنۍ چارې په دفتر او د تګ راتګ پر مهال منظمې وساتئ.",
       "hero.primary": "ډاونلوډونه وګورئ",
