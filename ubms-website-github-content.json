@@ -40,6 +40,18 @@
         "descriptionFa": "فهرست پخش خود را اینجا اضافه کنید",
         "descriptionPs": "خپل پلیلېست دلته اضافه کړئ"
       }
+      ,
+      {
+        "id": "ubms-third-playlist",
+        "enabled": false,
+        "title": "third Playlist",
+        "description": "Add your videos here",
+        "url": "https://www.youtube.com/watch?v=BaIgTKj1iCQ&list=PL0eyrZgxdwhy7byLHsVkuhtRV_IpoJU7n",
+        "titleFa": "فهرست پخش دوم",
+        "titlePs": "دویم پلیلېست",
+        "descriptionFa": "فهرست پخش خود را اینجا اضافه کنید",
+        "descriptionPs": "خپل پلیلېست دلته اضافه کړئ"
+      }
     ],
     "videos": [
       {
@@ -71,15 +83,30 @@
           "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
         },
         "url": "https://www.youtube.com/watch?v=aaj8EyvncPs"
+      },
+      {
+        "id": "tutorial-03",
+        "enabled": true,
+        "title": {
+          "en": "UBMS Video Tutorial 03",
+          "ps": "د UBMS ویډیويي لارښود 03",
+          "fa": "آموزش ویدیویی UBMS شماره 03"
+        },
+        "description": {
+          "en": "Watch this individual tutorial in the UBMS System Guide.",
+          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+        },
+        "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
       }
     ]
   },
   "sections": {
       "playlists": {
         "title": {
-          "en": "System Guide Playlists",
-          "fa": "فهرست‌های پخش راهنمای سیستم",
-          "ps": "د سیسټم لارښود پلیلېستونه"
+          "en": "System Guide Playlists test",
+          "fa": "فهرست‌های پخش راهنمای سیستم امتحان",
+          "ps": "د سیسټم لارښود پلیلېستونه امتحانی"
         },
         "description": {
           "en": "Explore complete UBMS video courses and step-by-step playlist lessons.",
@@ -103,7 +130,7 @@
   },
   "translations": {
     "en": {
-      "email.title": "Email support",
+      "email.title": "Email support tested",
       "email.description": "Write to our support team. We will reply to the email address you provide.",
       "email.name": "Your name (optional)",
       "email.address": "Your email address",
@@ -245,7 +272,7 @@
       "downloads.comingSoon": "Coming soon"
     },
     "fa": {
-      "email.title": "پشتیبانی از طریق ایمیل",
+      "email.title": "امتحانی پشتیبانی از طریق ایمیل",
       "email.description": "پیام خود را به تیم پشتیبانی بفرستید. پاسخ را به ایمیل شما ارسال می‌کنیم.",
       "email.name": "نام شما (اختیاری)",
       "email.address": "آدرس ایمیل شما",
@@ -387,7 +414,7 @@
       "downloads.comingSoon": "به‌زودی"
     },
     "ps": {
-      "email.title": "د برېښنالیک ملاتړ",
+      "email.title": "امتحان شول د برېښنالیک ملاتړ",
       "email.description": "خپل پیغام د ملاتړ ټیم ته واستوئ. موږ به ستاسو برېښنالیک ته ځواب درکړو.",
       "email.name": "ستاسو نوم (اختیاري)",
       "email.address": "ستاسو برېښنالیک",
