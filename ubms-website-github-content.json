@@ -3,14 +3,19 @@
   "branding": {
     "companyName": "UBMS",
     "logoUrl": "https://play-lh.googleusercontent.com/GtKFl3vJWFZ_EbBrOhFjHSMlawFX5Vo4p1vFqH69HwCWFYeg7_okE7Ez2PUwPENpyaI0Taubat8aXEVt78gPTw=w480-h960-rw",
-    "overviewImageUrl": "https://cdn.mos.cms.futurecdn.net/mc5YNiwiKoXBXpeitPF9Hm-2560-80.jpg",
+    "overviewImageUrl": "https://media.wired.com/photos/6aaaec53c53df60b4a3e7eb4/3:2/w_1920,c_limit/The-Top-New-Features-in-Apple%E2%80%99s-macOS-27-Golden-Gate.jpg",
     "siteTitle": "UBMS | Business Management",
     "platformIconUrls": {
       "windows": "https://i.pinimg.com/1200x/2f/1f/59/2f1f597d7c61415c6f9019ac5e93f267.jpg",
       "macos": "https://i.pinimg.com/736x/12/e1/0b/12e10b03f899ff49791f997b07b6aa58.jpg",
       "android": "https://i.pinimg.com/1200x/ea/09/40/ea0940adbf8328918095279b0d5aff61.jpg",
       "ios": "https://i.pinimg.com/736x/02/b5/1d/02b51dc1b1a6daaabc891ae2da4afcd1.jpg"
-    }
+    },
+    "overviewImageUrls": [
+      "https://images.hdqwalls.com/download/iphone-duo-7t-1920x1200.jpg",
+      "https://images.hdqwalls.com/download/iphone-duo-5k-qa-1920x1200.jpg",
+      "https://images.hdqwalls.com/download/macbook-pro-2026-lc-1920x1200.jpg"
+    ]
   },
   "contact": {
     "email": "shiraghaappstore@gmail.com",
