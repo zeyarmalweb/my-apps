@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "branding": {
-    "companyName": "UB-SYSTEM",
+    "companyName": "UBMS",
     "logoUrl": "https://play-lh.googleusercontent.com/GtKFl3vJWFZ_EbBrOhFjHSMlawFX5Vo4p1vFqH69HwCWFYeg7_okE7Ez2PUwPENpyaI0Taubat8aXEVt78gPTw=w480-h960-rw",
-    "overviewImageUrl": "https://play-lh.googleusercontent.com/VfnTE0-vixvrXm3DOY2FgoKw49u9IE5QouVLlh4nz9vWQlP0oDWY916g4z8BjzVqZjl31QVOukNoi9v5dtEunA=w1024-h500-rw",
-    "siteTitle": "UB-SYSTEM | Business Management",
+    "overviewImageUrl": "https://media.wired.com/photos/6aaaec53c53df60b4a3e7eb4/3:2/w_1920,c_limit/The-Top-New-Features-in-Apple%E2%80%99s-macOS-27-Golden-Gate.jpg",
+    "siteTitle": "UBMS | Business Management",
     "platformIconUrls": {
       "windows": "https://i.pinimg.com/1200x/2f/1f/59/2f1f597d7c61415c6f9019ac5e93f267.jpg",
       "macos": "https://i.pinimg.com/736x/12/e1/0b/12e10b03f899ff49791f997b07b6aa58.jpg",
@@ -572,7 +572,8 @@
       "store.ios": "Status Maker - Quote Maker",
       "theme.light": "Switch to light theme",
       "theme.dark": "Switch to dark theme",
-      "downloads.comingSoon": "Coming soon"
+      "downloads.comingSoon": "Coming soon",
+      "footer.address": "Kabul - Afghanistan"
     },
     "fa": {
       "email.title": "امتحانی پشتیبانی از طریق ایمیل",
@@ -714,7 +715,8 @@
       "store.ios": "Status Maker - Quote Maker",
       "theme.light": "تغییر به حالت روشن",
       "theme.dark": "تغییر به حالت تاریک",
-      "downloads.comingSoon": "به‌زودی"
+      "downloads.comingSoon": "به‌زودی",
+      "footer.address": "کابل افغانستان"
     },
     "ps": {
       "email.title": "امتحان شول د برېښنالیک ملاتړ",
@@ -856,7 +858,8 @@
       "store.ios": "Status Maker - Quote Maker",
       "theme.light": "روښانه حالت ته لاړ شئ",
       "theme.dark": "تیاره حالت ته لاړ شئ",
-      "downloads.comingSoon": "ډېر ژر"
+      "downloads.comingSoon": "ډېر ژر",
+      "footer.address": "افغانستان کابل"
     }
   }
 }
