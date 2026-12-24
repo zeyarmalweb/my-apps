@@ -866,5 +866,153 @@
       "downloads.comingSoon": "ډېر ژر",
       "footer.address": "افغانستان کابل"
     }
+  },
+  "subscriptions": {
+    "enabled": true,
+    "currency": "USD",
+    "plans": [
+      {
+        "id": "core",
+        "enabled": true,
+        "featured": false,
+        "name": {
+          "en": "UBMS Core Plan",
+          "ps": "د UBMS اساسي پلان",
+          "fa": "پلن اساسی UBMS"
+        },
+        "description": {
+          "en": "Flexible business tools. Confirm the exact scope and billing terms with our team.",
+          "ps": "د خدمت جزئیات او د تادیې شرایط له ټیم سره تایید کړئ.",
+          "fa": "جزئیات خدمات و شرایط پرداخت را با تیم تأیید کنید."
+        },
+        "badge": {},
+        "price": 190,
+        "originalPrice": 250,
+        "features": [
+          {
+            "en": "Essential business workflows",
+            "ps": "د سوداګرۍ بنسټیز کاري بهیرونه",
+            "fa": "فرآیندهای اساسی کسب‌وکار"
+          },
+          {
+            "en": "Product and inventory tracking",
+            "ps": "د توکو او زېرمې څارنه",
+            "fa": "پیگیری محصولات و موجودی"
+          },
+          {
+            "en": "Sales records and invoices",
+            "ps": "د پلور ثبت او بېلونه",
+            "fa": "ثبت فروش و فاکتورها"
+          },
+          {
+            "en": "Standard reporting",
+            "ps": "معیاري راپورونه",
+            "fa": "گزارش‌های معیاری"
+          },
+          {
+            "en": "Email support",
+            "ps": "د برېښنالیک ملاتړ",
+            "fa": "پشتیبانی ایمیلی"
+          }
+        ],
+        "actionUrl": ""
+      },
+      {
+        "id": "professional",
+        "enabled": true,
+        "featured": true,
+        "name": {
+          "en": "UBMS Professional Plan",
+          "ps": "د UBMS مسلکي پلان",
+          "fa": "پلن حرفه‌ای UBMS"
+        },
+        "description": {
+          "en": "Flexible business tools. Confirm the exact scope and billing terms with our team.",
+          "ps": "د خدمت جزئیات او د تادیې شرایط له ټیم سره تایید کړئ.",
+          "fa": "جزئیات خدمات و شرایط پرداخت را با تیم تأیید کنید."
+        },
+        "badge": {
+          "en": "Most popular",
+          "ps": "تر ټولو مشهور",
+          "fa": "محبوب‌ترین"
+        },
+        "price": 390,
+        "originalPrice": 450,
+        "features": [
+          {
+            "en": "Everything in Core",
+            "ps": "د اساسي پلان ټولې ځانګړنې",
+            "fa": "تمام امکانات پلن اساسی"
+          },
+          {
+            "en": "Expanded operational reporting",
+            "ps": "پراخ عملیاتي راپورونه",
+            "fa": "گزارش‌های گسترده عملیاتی"
+          },
+          {
+            "en": "Purchases and supplier workflows",
+            "ps": "د پېرود او عرضه کوونکو بهیرونه",
+            "fa": "فرآیندهای خرید و تأمین‌کنندگان"
+          },
+          {
+            "en": "Advanced finance overview",
+            "ps": "پرمختللې مالي کتنه",
+            "fa": "نمای پیشرفته امور مالی"
+          },
+          {
+            "en": "Priority support",
+            "ps": "لومړیتوب لرونکی ملاتړ",
+            "fa": "پشتیبانی اولویت‌دار"
+          }
+        ],
+        "actionUrl": ""
+      },
+      {
+        "id": "enterprise",
+        "enabled": true,
+        "featured": false,
+        "name": {
+          "en": "UBMS Enterprise Plan",
+          "ps": "د UBMS تصدۍ پلان",
+          "fa": "پلن سازمانی UBMS"
+        },
+        "description": {
+          "en": "Flexible business tools. Confirm the exact scope and billing terms with our team.",
+          "ps": "د خدمت جزئیات او د تادیې شرایط له ټیم سره تایید کړئ.",
+          "fa": "جزئیات خدمات و شرایط پرداخت را با تیم تأیید کنید."
+        },
+        "badge": {},
+        "price": 590,
+        "originalPrice": 650,
+        "features": [
+          {
+            "en": "Everything in Professional",
+            "ps": "د مسلکي پلان ټولې ځانګړنې",
+            "fa": "تمام امکانات پلن حرفه‌ای"
+          },
+          {
+            "en": "Multi-team workflow planning",
+            "ps": "د څو ټیمونو کاري پلان",
+            "fa": "برنامه‌ریزی کار چند تیم"
+          },
+          {
+            "en": "Extended analytics and reports",
+            "ps": "پراخ تحلیلونه او راپورونه",
+            "fa": "تحلیل‌ها و گزارش‌های گسترده"
+          },
+          {
+            "en": "Deployment guidance",
+            "ps": "د نصب او پلي کولو لارښوونه",
+            "fa": "راهنمای راه‌اندازی"
+          },
+          {
+            "en": "Dedicated onboarding consultation",
+            "ps": "د پیل ځانګړې مشوره",
+            "fa": "مشاوره اختصاصی شروع کار"
+          }
+        ],
+        "actionUrl": ""
+      }
+    ]
   }
 }
