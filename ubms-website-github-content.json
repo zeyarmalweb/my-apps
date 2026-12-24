@@ -587,7 +587,9 @@
       "plans.save": "Save",
       "plans.action": "Enquire about this plan",
       "plans.enquiryMessage": "Hello, I would like to know more about",
-      "plans.disclaimer": "Plan features are proposed examples. Please confirm exact availability, licensing, duration and terms before purchase."
+      "plans.disclaimer": "Plan features are proposed examples. Please confirm exact availability, licensing, duration and terms before purchase.",
+      "plans.timer.label": "Special offer ends in",
+      "plans.timer.units": "DAYS  ·  HOURS  ·  MIN  ·  SEC"
     },
     "fa": {
       "email.title": "امتحانی پشتیبانی از طریق ایمیل",
@@ -739,7 +741,9 @@
       "plans.save": "صرفه‌جویی",
       "plans.action": "پرسش درباره این پلن",
       "plans.enquiryMessage": "سلام، درباره این پلن معلومات می‌خواهم:",
-      "plans.disclaimer": "ویژگی‌ها نمونه‌های پیشنهادی‌اند. پیش از خرید، دسترسی به خدمات، جواز، مدت و شرایط را تأیید کنید."
+      "plans.disclaimer": "ویژگی‌ها نمونه‌های پیشنهادی‌اند. پیش از خرید، دسترسی به خدمات، جواز، مدت و شرایط را تأیید کنید.",
+      "plans.timer.label": "زمان باقی‌مانده تخفیف",
+      "plans.timer.units": "روز  ·  ساعت  ·  دقیقه  ·  ثانیه"
     },
     "ps": {
       "email.title": "امتحان شول د برېښنالیک ملاتړ",
@@ -891,7 +895,9 @@
       "plans.save": "سپما",
       "plans.action": "د دې پلان په اړه پوښتنه",
       "plans.enquiryMessage": "سلام، د دې پلان په اړه معلومات غواړم:",
-      "plans.disclaimer": "ځانګړنې بېلګې دي. له پېرود مخکې د خدمتونو شتون، جواز، موده او شرایط تایید کړئ."
+      "plans.disclaimer": "ځانګړنې بېلګې دي. له پېرود مخکې د خدمتونو شتون، جواز، موده او شرایط تایید کړئ.",
+      "plans.timer.label": "د تخفیف پاتې وخت",
+      "plans.timer.units": "ورځې  ·  ساعتونه  ·  دقیقې  ·  ثانیې"
     }
   },
   "subscriptions": {
@@ -947,6 +953,15 @@
           "en": "Yearly",
           "ps": "کلنی",
           "fa": "سالانه"
+        },
+        "timer": {
+          "enabled": true,
+          "endsAt": "2027-01-31T23:59:59+04:30",
+          "label": {
+            "en": "Special offer ends in",
+            "ps": "د تخفیف پاتې وخت",
+            "fa": "زمان باقی‌مانده تخفیف"
+          }
         }
       },
       {
@@ -1002,6 +1017,15 @@
           "en": "Yearly",
           "ps": "کلنی",
           "fa": "سالانه"
+        },
+        "timer": {
+          "enabled": true,
+          "endsAt": "2027-01-31T23:59:59+04:30",
+          "label": {
+            "en": "Special offer ends in",
+            "ps": "د تخفیف پاتې وخت",
+            "fa": "زمان باقی‌مانده تخفیف"
+          }
         }
       },
       {
@@ -1053,6 +1077,15 @@
           "en": "Yearly",
           "ps": "کلنی",
           "fa": "سالانه"
+        },
+        "timer": {
+          "enabled": true,
+          "endsAt": "2027-01-31T23:59:59+04:30",
+          "label": {
+            "en": "Special offer ends in",
+            "ps": "د تخفیف پاتې وخت",
+            "fa": "زمان باقی‌مانده تخفیف"
+          }
         }
       }
     ]
