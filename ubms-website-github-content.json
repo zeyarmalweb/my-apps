@@ -578,7 +578,16 @@
       "theme.light": "Switch to light theme",
       "theme.dark": "Switch to dark theme",
       "downloads.comingSoon": "Coming soon",
-      "footer.address": "Kabul - Afghanistan"
+      "footer.address": "Kabul - Afghanistan",
+      "nav.plans": "Plans",
+      "plans.eyebrow": "SIMPLE, TRANSPARENT PRICING",
+      "plans.title": "Find the right UBMS plan",
+      "plans.description": "Choose a package for your business. All prices and included features can be updated at any time.",
+      "plans.included": "Included features",
+      "plans.save": "Save",
+      "plans.action": "Enquire about this plan",
+      "plans.enquiryMessage": "Hello, I would like to know more about",
+      "plans.disclaimer": "Plan features are proposed examples. Please confirm exact availability, licensing, duration and terms before purchase."
     },
     "fa": {
       "email.title": "امتحانی پشتیبانی از طریق ایمیل",
@@ -721,7 +730,16 @@
       "theme.light": "تغییر به حالت روشن",
       "theme.dark": "تغییر به حالت تاریک",
       "downloads.comingSoon": "به‌زودی",
-      "footer.address": "کابل افغانستان"
+      "footer.address": "کابل افغانستان",
+      "nav.plans": "پلن‌ها",
+      "plans.eyebrow": "قیمت‌گذاری ساده و روشن",
+      "plans.title": "پلن مناسب UBMS را انتخاب کنید",
+      "plans.description": "بسته مناسب کسب‌وکار خود را انتخاب کنید. قیمت‌ها و ویژگی‌ها در هر زمان قابل تغییر هستند.",
+      "plans.included": "ویژگی‌های شامل",
+      "plans.save": "صرفه‌جویی",
+      "plans.action": "پرسش درباره این پلن",
+      "plans.enquiryMessage": "سلام، درباره این پلن معلومات می‌خواهم:",
+      "plans.disclaimer": "ویژگی‌ها نمونه‌های پیشنهادی‌اند. پیش از خرید، دسترسی به خدمات، جواز، مدت و شرایط را تأیید کنید."
     },
     "ps": {
       "email.title": "امتحان شول د برېښنالیک ملاتړ",
@@ -864,7 +882,16 @@
       "theme.light": "روښانه حالت ته لاړ شئ",
       "theme.dark": "تیاره حالت ته لاړ شئ",
       "downloads.comingSoon": "ډېر ژر",
-      "footer.address": "افغانستان کابل"
+      "footer.address": "افغانستان کابل",
+      "nav.plans": "پلانونه",
+      "plans.eyebrow": "روښانه او اسانه بیې",
+      "plans.title": "خپل مناسب UBMS پلان غوره کړئ",
+      "plans.description": "د خپلې سوداګرۍ لپاره پلان وټاکئ. ټولې بیې او ځانګړنې هر وخت بدلولی شئ.",
+      "plans.included": "شاملې ځانګړنې",
+      "plans.save": "سپما",
+      "plans.action": "د دې پلان په اړه پوښتنه",
+      "plans.enquiryMessage": "سلام، د دې پلان په اړه معلومات غواړم:",
+      "plans.disclaimer": "ځانګړنې بېلګې دي. له پېرود مخکې د خدمتونو شتون، جواز، موده او شرایط تایید کړئ."
     }
   },
   "subscriptions": {
@@ -915,7 +942,12 @@
             "fa": "پشتیبانی ایمیلی"
           }
         ],
-        "actionUrl": ""
+        "actionUrl": "",
+        "yearly": {
+          "en": "Yearly",
+          "ps": "کلنی",
+          "fa": "سالانه"
+        }
       },
       {
         "id": "professional",
@@ -965,7 +997,12 @@
             "fa": "پشتیبانی اولویت‌دار"
           }
         ],
-        "actionUrl": ""
+        "actionUrl": "",
+        "yearly": {
+          "en": "Yearly",
+          "ps": "کلنی",
+          "fa": "سالانه"
+        }
       },
       {
         "id": "enterprise",
@@ -1011,7 +1048,12 @@
             "fa": "مشاوره اختصاصی شروع کار"
           }
         ],
-        "actionUrl": ""
+        "actionUrl": "",
+        "yearly": {
+          "en": "Yearly",
+          "ps": "کلنی",
+          "fa": "سالانه"
+        }
       }
     ]
   }
