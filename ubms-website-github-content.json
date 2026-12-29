@@ -4,24 +4,23 @@
     "companyName": "MONUXO",
     "logoUrl": "https://play-lh.googleusercontent.com/GtKFl3vJWFZ_EbBrOhFjHSMlawFX5Vo4p1vFqH69HwCWFYeg7_okE7Ez2PUwPENpyaI0Taubat8aXEVt78gPTw=w480-h960-rw",
     "overviewImageUrl": "https://media.wired.com/photos/6aaaec53c53df60b4a3e7eb4/3:2/w_1920,c_limit/The-Top-New-Features-in-Apple%E2%80%99s-macOS-27-Golden-Gate.jpg",
-    "siteTitle": "MONUXO | Manage Smart. Grow Beyond",
+    "siteTitle": "MONUXO | Manage Smart. Grow Beyond.",
     "platformIconUrls": {
-      "windows": "",
-      "macos": "",
-      "android": "",
-      "ios": ""
+      "windows": "https://i.pinimg.com/1200x/2f/1f/59/2f1f597d7c61415c6f9019ac5e93f267.jpg",
+      "macos": "https://i.pinimg.com/736x/12/e1/0b/12e10b03f899ff49791f997b07b6aa58.jpg",
+      "android": "https://i.pinimg.com/1200x/ea/09/40/ea0940adbf8328918095279b0d5aff61.jpg",
+      "ios": "https://i.pinimg.com/736x/02/b5/1d/02b51dc1b1a6daaabc891ae2da4afcd1.jpg"
     },
     "overviewImageUrls": [
-      "https://images.hdqwalls.com/download/iphone-duo-7t-1920x1200.jpg",
-      "https://images.hdqwalls.com/download/iphone-duo-5k-qa-1920x1200.jpg",
-      "https://images.hdqwalls.com/download/macbook-pro-2026-lc-1920x1200.jpg"
-    ]
+      "https://media.wired.com/photos/6aaaec53c53df60b4a3e7eb4/3:2/w_1920,c_limit/The-Top-New-Features-in-Apple%E2%80%99s-macOS-27-Golden-Gate.jpg"
+    ],
+    "subtitle": "Manage Smart. Grow Beyond."
   },
   "contact": {
     "email": "shiraghaappstore@gmail.com",
     "phone": "",
-    "whatsapp": "+93 749 337 531",
-    "whatsappIconUrl": ""
+    "whatsapp": "0749337531",
+    "whatsappIconUrl": "https://i.pinimg.com/736x/b2/bb/a8/b2bba8108121bacb260041846488f82f.jpg"
   },
   "downloads": {
     "android": "https://play.google.com/store/apps/details?id=com.musicplayer.mp3player.songsplayer",
@@ -35,14 +34,14 @@
         "id": "ubms-first-playlist",
         "enabled": true,
         "title": {
-          "en": "UBMS System Guide",
-          "ps": "د UBMS بشپړ سیسټم لارښود",
-          "fa": "راهنمای کامل سیستم UBMS"
+          "en": "MONUXO System Guide",
+          "ps": "د MONUXO بشپړ سیسټم لارښود",
+          "fa": "راهنمای کامل سیستم MONUXO"
         },
         "description": {
           "en": "Complete video lessons",
-          "ps": "د UBMS سیسټم بشپړ ویډیويي درسونه",
-          "fa": "درس‌های کامل ویدیویی سیستم UBMS"
+          "ps": "د MONUXO سیسټم بشپړ ویډیويي درسونه",
+          "fa": "درس‌های کامل ویدیویی سیستم MONUXO"
         },
         "url": "https://www.youtube.com/watch?v=jqxz7QvdWk8&list=PLjVLYmrlmjGfGLShoW0vVX_tcyT8u1Y3E"
       },
@@ -80,9 +79,9 @@
         "id": "ubms-playlist-04",
         "enabled": true,
         "title": {
-          "en": "UBMS Playlist 04",
-          "ps": "د UBMS پلیلېست 04",
-          "fa": "فهرست پخش UBMS شماره 04"
+          "en": "MONUXO Playlist 04",
+          "ps": "د MONUXO پلیلېست 04",
+          "fa": "فهرست پخش MONUXO شماره 04"
         },
         "description": {
           "en": "Add a YouTube playlist URL and enable this playlist.",
@@ -95,9 +94,9 @@
         "id": "ubms-playlist-05",
         "enabled": true,
         "title": {
-          "en": "UBMS Playlist 05",
-          "ps": "د UBMS پلیلېست 05",
-          "fa": "فهرست پخش UBMS شماره 05"
+          "en": "MONUXO Playlist 05",
+          "ps": "د MONUXO پلیلېست 05",
+          "fa": "فهرست پخش MONUXO شماره 05"
         },
         "description": {
           "en": "Add a YouTube playlist URL and enable this playlist.",
@@ -110,9 +109,9 @@
         "id": "ubms-playlist-06",
         "enabled": true,
         "title": {
-          "en": "UBMS Playlist 06",
-          "ps": "د UBMS پلیلېست 06",
-          "fa": "فهرست پخش UBMS شماره 06"
+          "en": "MONUXO Playlist 06",
+          "ps": "د MONUXO پلیلېست 06",
+          "fa": "فهرست پخش MONUXO شماره 06"
         },
         "description": {
           "en": "Add a YouTube playlist URL and enable this playlist.",
@@ -125,9 +124,9 @@
         "id": "ubms-playlist-07",
         "enabled": true,
         "title": {
-          "en": "UBMS Playlist 07",
-          "ps": "د UBMS پلیلېست 07",
-          "fa": "فهرست پخش UBMS شماره 07"
+          "en": "MONUXO Playlist 07",
+          "ps": "د MONUXO پلیلېست 07",
+          "fa": "فهرست پخش MONUXO شماره 07"
         },
         "description": {
           "en": "Add a YouTube playlist URL and enable this playlist.",
@@ -140,9 +139,9 @@
         "id": "ubms-playlist-08",
         "enabled": true,
         "title": {
-          "en": "UBMS Playlist 08",
-          "ps": "د UBMS پلیلېست 08",
-          "fa": "فهرست پخش UBMS شماره 08"
+          "en": "MONUXO Playlist 08",
+          "ps": "د MONUXO پلیلېست 08",
+          "fa": "فهرست پخش MONUXO شماره 08"
         },
         "description": {
           "en": "Add a YouTube playlist URL and enable this playlist.",
@@ -155,9 +154,9 @@
         "id": "ubms-playlist-09",
         "enabled": true,
         "title": {
-          "en": "UBMS Playlist 09",
-          "ps": "د UBMS پلیلېست 09",
-          "fa": "فهرست پخش UBMS شماره 09"
+          "en": "MONUXO Playlist 09",
+          "ps": "د MONUXO پلیلېست 09",
+          "fa": "فهرست پخش MONUXO شماره 09"
         },
         "description": {
           "en": "Add a YouTube playlist URL and enable this playlist.",
@@ -172,14 +171,14 @@
         "id": "tutorial-01",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 01",
-          "ps": "د UBMS ویډیويي لارښود 01",
-          "fa": "آموزش ویدیویی UBMS شماره 01"
+          "en": "MONUXO Video Tutorial 01",
+          "ps": "د MONUXO ویډیويي لارښود 01",
+          "fa": "آموزش ویدیویی MONUXO شماره 01"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Watch this individual tutorial in the MONUXO System Guide.",
+          "ps": "د MONUXO سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم MONUXO تماشا کنید."
         },
         "url": "https://www.youtube.com/watch?v=TW4uJT3hESM"
       },
@@ -187,14 +186,14 @@
         "id": "tutorial-02",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 02",
-          "ps": "د UBMS ویډیويي لارښود 02",
-          "fa": "آموزش ویدیویی UBMS شماره 02"
+          "en": "MONUXO Video Tutorial 02",
+          "ps": "د MONUXO ویډیويي لارښود 02",
+          "fa": "آموزش ویدیویی MONUXO شماره 02"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Watch this individual tutorial in the MONUXO System Guide.",
+          "ps": "د MONUXO سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم MONUXO تماشا کنید."
         },
         "url": "https://www.youtube.com/watch?v=aaj8EyvncPs"
       },
@@ -202,14 +201,14 @@
         "id": "tutorial-03",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 03",
-          "ps": "د UBMS ویډیويي لارښود 03",
-          "fa": "آموزش ویدیویی UBMS شماره 03"
+          "en": "MONUXO Video Tutorial 03",
+          "ps": "د MONUXO ویډیويي لارښود 03",
+          "fa": "آموزش ویدیویی MONUXO شماره 03"
         },
         "description": {
-          "en": "Watch this individual tutorial in the UBMS System Guide.",
-          "ps": "د UBMS سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
-          "fa": "این درس ویدیویی را در راهنمای سیستم UBMS تماشا کنید."
+          "en": "Watch this individual tutorial in the MONUXO System Guide.",
+          "ps": "د MONUXO سیسټم لارښود کې دا جلا ویډیويي درس وګورئ.",
+          "fa": "این درس ویدیویی را در راهنمای سیستم MONUXO تماشا کنید."
         },
         "url": "https://www.youtube.com/watch?v=oYRda7UtuhA"
       },
@@ -217,9 +216,9 @@
         "id": "tutorial-04",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 04",
-          "ps": "د UBMS ویډیويي لارښود 04",
-          "fa": "آموزش ویدیویی UBMS شماره 04"
+          "en": "MONUXO Video Tutorial 04",
+          "ps": "د MONUXO ویډیويي لارښود 04",
+          "fa": "آموزش ویدیویی MONUXO شماره 04"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -232,9 +231,9 @@
         "id": "tutorial-05",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 05",
-          "ps": "د UBMS ویډیويي لارښود 05",
-          "fa": "آموزش ویدیویی UBMS شماره 05"
+          "en": "MONUXO Video Tutorial 05",
+          "ps": "د MONUXO ویډیويي لارښود 05",
+          "fa": "آموزش ویدیویی MONUXO شماره 05"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -247,9 +246,9 @@
         "id": "tutorial-06",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 06",
-          "ps": "د UBMS ویډیويي لارښود 06",
-          "fa": "آموزش ویدیویی UBMS شماره 06"
+          "en": "MONUXO Video Tutorial 06",
+          "ps": "د MONUXO ویډیويي لارښود 06",
+          "fa": "آموزش ویدیویی MONUXO شماره 06"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -262,9 +261,9 @@
         "id": "tutorial-07",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 07",
-          "ps": "د UBMS ویډیويي لارښود 07",
-          "fa": "آموزش ویدیویی UBMS شماره 07"
+          "en": "MONUXO Video Tutorial 07",
+          "ps": "د MONUXO ویډیويي لارښود 07",
+          "fa": "آموزش ویدیویی MONUXO شماره 07"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -277,9 +276,9 @@
         "id": "tutorial-08",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 08",
-          "ps": "د UBMS ویډیويي لارښود 08",
-          "fa": "آموزش ویدیویی UBMS شماره 08"
+          "en": "MONUXO Video Tutorial 08",
+          "ps": "د MONUXO ویډیويي لارښود 08",
+          "fa": "آموزش ویدیویی MONUXO شماره 08"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -292,9 +291,9 @@
         "id": "tutorial-09",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 09",
-          "ps": "د UBMS ویډیويي لارښود 09",
-          "fa": "آموزش ویدیویی UBMS شماره 09"
+          "en": "MONUXO Video Tutorial 09",
+          "ps": "د MONUXO ویډیويي لارښود 09",
+          "fa": "آموزش ویدیویی MONUXO شماره 09"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -307,9 +306,9 @@
         "id": "tutorial-10",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 10",
-          "ps": "د UBMS ویډیويي لارښود 10",
-          "fa": "آموزش ویدیویی UBMS شماره 10"
+          "en": "MONUXO Video Tutorial 10",
+          "ps": "د MONUXO ویډیويي لارښود 10",
+          "fa": "آموزش ویدیویی MONUXO شماره 10"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -322,9 +321,9 @@
         "id": "tutorial-11",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 11",
-          "ps": "د UBMS ویډیويي لارښود 11",
-          "fa": "آموزش ویدیویی UBMS شماره 11"
+          "en": "MONUXO Video Tutorial 11",
+          "ps": "د MONUXO ویډیويي لارښود 11",
+          "fa": "آموزش ویدیویی MONUXO شماره 11"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -337,9 +336,9 @@
         "id": "tutorial-12",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 12",
-          "ps": "د UBMS ویډیويي لارښود 12",
-          "fa": "آموزش ویدیویی UBMS شماره 12"
+          "en": "MONUXO Video Tutorial 12",
+          "ps": "د MONUXO ویډیويي لارښود 12",
+          "fa": "آموزش ویدیویی MONUXO شماره 12"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -352,9 +351,9 @@
         "id": "tutorial-13",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 13",
-          "ps": "د UBMS ویډیويي لارښود 13",
-          "fa": "آموزش ویدیویی UBMS شماره 13"
+          "en": "MONUXO Video Tutorial 13",
+          "ps": "د MONUXO ویډیويي لارښود 13",
+          "fa": "آموزش ویدیویی MONUXO شماره 13"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -367,9 +366,9 @@
         "id": "tutorial-14",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 14",
-          "ps": "د UBMS ویډیويي لارښود 14",
-          "fa": "آموزش ویدیویی UBMS شماره 14"
+          "en": "MONUXO Video Tutorial 14",
+          "ps": "د MONUXO ویډیويي لارښود 14",
+          "fa": "آموزش ویدیویی MONUXO شماره 14"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -382,9 +381,9 @@
         "id": "tutorial-15",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 15",
-          "ps": "د UBMS ویډیويي لارښود 15",
-          "fa": "آموزش ویدیویی UBMS شماره 15"
+          "en": "MONUXO Video Tutorial 15",
+          "ps": "د MONUXO ویډیويي لارښود 15",
+          "fa": "آموزش ویدیویی MONUXO شماره 15"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -397,9 +396,9 @@
         "id": "tutorial-16",
         "enabled": true,
         "title": {
-          "en": "UBMS Video Tutorial 16",
-          "ps": "د UBMS ویډیويي لارښود 16",
-          "fa": "آموزش ویدیویی UBMS شماره 16"
+          "en": "MONUXO Video Tutorial 16",
+          "ps": "د MONUXO ویډیويي لارښود 16",
+          "fa": "آموزش ویدیویی MONUXO شماره 16"
         },
         "description": {
           "en": "Add a YouTube video URL and enable this tutorial.",
@@ -463,7 +462,7 @@
       "value.4": "Direct support channel",
       "statement.title": "Thoughtfully built for everyday business.",
       "statement.body": "A calmer way to organise sales, inventory, purchases and financial records, with clear workflows and straightforward guidance.",
-      "guide.page.eyebrow": "UBMS LEARNING CENTER",
+      "guide.page.eyebrow": "MONUXO LEARNING CENTER",
       "guide.page.title": "System Guide",
       "guide.page.body": "Watch the playlist or select an individual video below. Open any lesson on YouTube if needed.",
       "guide.page.playerTitle": "Watch the complete playlist",
@@ -479,7 +478,7 @@
       "guide.title": "Individual video tutorials",
       "guide.body": "Choose a video to play it here, or watch it directly on YouTube.",
       "guide.empty.title": "Video guides are coming soon",
-      "guide.empty.body": "Official UBMS tutorials will appear here as soon as they are published on YouTube.",
+      "guide.empty.body": "Official MONUXO tutorials will appear here as soon as they are published on YouTube.",
       "guide.search": "Search video tutorials",
       "guide.clear": "Clear filters",
       "guide.video": "video",
@@ -501,19 +500,19 @@
       "nav.features": "Features",
       "nav.how": "Getting started",
       "nav.contact": "Contact",
-      "nav.download": "Get UBMS",
+      "nav.download": "Get MONUXO",
       "nav.menu": "Open navigation",
       "nav.language": "Website language",
       "header.support": "WhatsApp",
-      "brand.subtitle": "BUSINESS MANAGEMENT",
+      "brand.subtitle": "Manage Smart. Grow Beyond.",
       "hero.eyebrow": "BUSINESS MANAGEMENT, MADE SIMPLE",
       "hero.title1": "Sales, stock & finance.",
       "hero.title2": "One clear platform.",
-      "hero.body": "Manage sales, stock, purchases and finances in one clear workspace. UBMS helps you stay on top of daily operations, whether you're at your desk or on the move.",
+      "hero.body": "Manage sales, stock, purchases and finances in one clear workspace. MONUXO helps you stay on top of daily operations, whether you're at your desk or on the move.",
       "hero.primary": "View downloads",
       "hero.secondary": "Watch system guide",
       "hero.preview": "Product interface illustration, not a live account",
-      "hero.imagelabel": "Illustration of UBMS desktop and mobile dashboards",
+      "hero.imagelabel": "Illustration of MONUXO desktop and mobile dashboards",
       "hero.trust1": "Windows & Mac",
       "hero.trust2": "Android & iOS",
       "hero.trust3": "English · Dari · Pashto",
@@ -529,7 +528,7 @@
       "downloads.mac.desc": "Mac App Store",
       "downloads.android.desc": "Google Play",
       "downloads.ios.desc": "Apple App Store",
-      "features.eyebrow": "WHY UBMS",
+      "features.eyebrow": "WHY MONUXO",
       "features.title": "Less switching. More doing.",
       "features.body": "From your first sale to your end-of-day review, keep the important parts of your business connected in a way that's easy to understand.",
       "features.1.title": "Sales & invoices",
@@ -550,8 +549,8 @@
       "how.3.title": "Install from the store",
       "how.3.body": "Follow the steps shown by the platform store on your device.",
       "contact.eyebrow": "LET’S TALK",
-      "contact.title": "Questions about UBMS? We’re here to help.",
-      "contact.body": "Questions about UBMS? Contact us by email or WhatsApp.",
+      "contact.title": "Questions about MONUXO? We’re here to help.",
+      "contact.body": "Questions about MONUXO? Contact us by email or WhatsApp.",
       "contact.email": "Email support",
       "contact.email.send": "Send by email",
       "contact.whatsapp": "WhatsApp support",
@@ -569,7 +568,7 @@
       "footer.copyright": "All rights reserved.",
       "common.backtotop": "Back to top",
       "common.error": "The link could not be opened. Please try again.",
-      "downloads.notice": "The linked applications are listed under their actual names and are not UBMS installers.",
+      "downloads.notice": "The linked applications are listed under their actual names and are not MONUXO installers.",
       "store.open": "View app",
       "store.windows": "Windows Media Player",
       "store.macos": "djay - DJ App & AI Mixer",
@@ -581,7 +580,7 @@
       "footer.address": "Kabul - Afghanistan",
       "nav.plans": "Plans",
       "plans.eyebrow": "SIMPLE, TRANSPARENT PRICING",
-      "plans.title": "Find the right UBMS plan",
+      "plans.title": "Find the right MONUXO plan",
       "plans.description": "Choose a package for your business. All prices and included features can be updated at any time.",
       "plans.included": "Included features",
       "plans.save": "Save",
@@ -589,7 +588,21 @@
       "plans.enquiryMessage": "Hello, I would like to know more about",
       "plans.disclaimer": "Plan features are proposed examples. Please confirm exact availability, licensing, duration and terms before purchase.",
       "plans.timer.label": "Special offer ends in",
-      "plans.timer.units": "DAYS  ·  HOURS  ·  MIN  ·  SEC"
+      "plans.timer.units": "DAYS  ·  HOURS  ·  MIN  ·  SEC",
+      "contact.page.eyebrow": "WE ARE HERE TO HELP",
+      "contact.page.title": "Contact the MONUXO team",
+      "contact.page.description": "Talk to us about plans, onboarding, product support or partnership opportunities.",
+      "contact.page.quick": "Choose how to reach us",
+      "contact.page.form": "Send an enquiry",
+      "contact.page.back": "Back to home",
+      "contact.page.topic": "What can we help with?",
+      "contact.page.topic.general": "General enquiry",
+      "contact.page.topic.plans": "Subscription plans",
+      "contact.page.topic.support": "Technical support",
+      "contact.page.topic.partnership": "Partnership",
+      "contact.page.info": "Kabul, Afghanistan",
+      "contact.page.note": "We open your email app or WhatsApp with a draft. Nothing is sent without your confirmation.",
+      "contact.page.emailAction": "Compose email"
     },
     "fa": {
       "email.title": "امتحانی پشتیبانی از طریق ایمیل",
@@ -617,7 +630,7 @@
       "value.4": "راه ارتباطی مستقیم با پشتیبانی",
       "statement.title": "طراحی سنجیده برای کسب‌وکارهای روزمره",
       "statement.body": "راهی روشن و منظم برای مدیریت فروش، موجودی، خریدها و امور مالی همراه با راهنمای ساده و قابل فهم.",
-      "guide.page.eyebrow": "مرکز آموزش UBMS",
+      "guide.page.eyebrow": "مرکز آموزش MONUXO",
       "guide.page.title": "راهنمای سیستم",
       "guide.page.body": "فهرست پخش یا ویدیوهای جداگانه را در پایین تماشا کنید. در صورت نیاز، ویدیو را در یوتیوب باز کنید.",
       "guide.page.playerTitle": "تماشای فهرست کامل ویدیوها",
@@ -633,7 +646,7 @@
       "guide.title": "ویدیوهای آموزشی جداگانه",
       "guide.body": "آموزش‌های ویدیویی گام‌به‌گام را تماشا کنید. ویدیو را همین‌جا پخش کنید یا در یوتیوب ببینید.",
       "guide.empty.title": "ویدیوهای آموزشی به‌زودی منتشر می‌شوند",
-      "guide.empty.body": "بعد از نشر ویدیوهای رسمی UBMS در یوتیوب، آن‌ها در این بخش نمایش داده می‌شوند.",
+      "guide.empty.body": "بعد از نشر ویدیوهای رسمی MONUXO در یوتیوب، آن‌ها در این بخش نمایش داده می‌شوند.",
       "guide.search": "جستجوی ویدیوهای آموزشی",
       "guide.clear": "پاک کردن فیلترها",
       "guide.video": "ویدیو",
@@ -655,19 +668,19 @@
       "nav.features": "امکانات",
       "nav.how": "شروع کار",
       "nav.contact": "تماس",
-      "nav.download": "دریافت UBMS",
+      "nav.download": "دریافت MONUXO",
       "nav.menu": "باز کردن فهرست",
       "nav.language": "زبان وب‌سایت",
       "header.support": "واتساپ",
-      "brand.subtitle": "مدیریت کسب‌وکار",
+      "brand.subtitle": "Manage Smart. Grow Beyond.",
       "hero.eyebrow": "مدیریت کسب‌وکار، ساده و منظم",
       "hero.title1": "فروش، موجودی و امور مالی.",
       "hero.title2": "همه در یک سیستم منظم.",
-      "hero.body": "فروش، موجودی، خرید و امور مالی را در یک محیط کاری روشن مدیریت کنید. UBMS به شما کمک می‌کند کارهای روزمره را در دفتر یا هنگام رفت‌وآمد منظم نگه دارید.",
+      "hero.body": "فروش، موجودی، خرید و امور مالی را در یک محیط کاری روشن مدیریت کنید. MONUXO به شما کمک می‌کند کارهای روزمره را در دفتر یا هنگام رفت‌وآمد منظم نگه دارید.",
       "hero.primary": "مشاهده دانلودها",
       "hero.secondary": "راهنمای ویدیویی سیستم",
       "hero.preview": "نمای نمونهٔ رابط برنامه؛ حساب واقعی نیست",
-      "hero.imagelabel": "تصویر نمونهٔ داشبورد UBMS در کمپیوتر و موبایل",
+      "hero.imagelabel": "تصویر نمونهٔ داشبورد MONUXO در کمپیوتر و موبایل",
       "hero.trust1": "ویندوز و مک",
       "hero.trust2": "اندروید و آی‌او‌اس",
       "hero.trust3": "انگلیسی · دری · پشتو",
@@ -683,7 +696,7 @@
       "downloads.mac.desc": "اپ استور مک",
       "downloads.android.desc": "گوگل پلی",
       "downloads.ios.desc": "اپ استور اپل",
-      "features.eyebrow": "چرا UBMS",
+      "features.eyebrow": "چرا MONUXO",
       "features.title": "ابزارهای کمتر؛ تمرکز بیشتر.",
       "features.body": "از نخستین فروش تا بررسی پایان روز، بخش‌های مهم کسب‌وکار را در محیطی منظم و قابل فهم کنار هم نگه دارید.",
       "features.1.title": "فروش و فاکتورها",
@@ -704,8 +717,8 @@
       "how.3.title": "نصب از فروشگاه",
       "how.3.body": "مراحل نصب نمایش‌داده‌شده در فروشگاه دستگاه خود را دنبال کنید.",
       "contact.eyebrow": "با ما در تماس شوید",
-      "contact.title": "دربارهٔ UBMS پرسشی دارید؟ در خدمت شما هستیم.",
-      "contact.body": "برای پرسش‌های مربوط به UBMS، از طریق ایمیل یا واتساپ با ما تماس بگیرید.",
+      "contact.title": "دربارهٔ MONUXO پرسشی دارید؟ در خدمت شما هستیم.",
+      "contact.body": "برای پرسش‌های مربوط به MONUXO، از طریق ایمیل یا واتساپ با ما تماس بگیرید.",
       "contact.email": "پشتیبانی ایمیل",
       "contact.email.send": "ارسال از طریق ایمیل",
       "contact.whatsapp": "پشتیبانی واتساپ",
@@ -723,7 +736,7 @@
       "footer.copyright": "تمام حقوق محفوظ است.",
       "common.backtotop": "بازگشت به بالا",
       "common.error": "لینک باز نشد. لطفاً دوباره تلاش کنید.",
-      "downloads.notice": "این لینک‌ها به برنامه‌های درج‌شده با نام اصلی‌شان می‌روند و نصب‌کنندهٔ UBMS نیستند.",
+      "downloads.notice": "این لینک‌ها به برنامه‌های درج‌شده با نام اصلی‌شان می‌روند و نصب‌کنندهٔ MONUXO نیستند.",
       "store.open": "مشاهدهٔ برنامه",
       "store.windows": "Windows Media Player",
       "store.macos": "djay - DJ App & AI Mixer",
@@ -735,7 +748,7 @@
       "footer.address": "کابل افغانستان",
       "nav.plans": "پلن‌ها",
       "plans.eyebrow": "قیمت‌گذاری ساده و روشن",
-      "plans.title": "پلن مناسب UBMS را انتخاب کنید",
+      "plans.title": "پلن مناسب MONUXO را انتخاب کنید",
       "plans.description": "بسته مناسب کسب‌وکار خود را انتخاب کنید. قیمت‌ها و ویژگی‌ها در هر زمان قابل تغییر هستند.",
       "plans.included": "ویژگی‌های شامل",
       "plans.save": "صرفه‌جویی",
@@ -743,7 +756,21 @@
       "plans.enquiryMessage": "سلام، درباره این پلن معلومات می‌خواهم:",
       "plans.disclaimer": "ویژگی‌ها نمونه‌های پیشنهادی‌اند. پیش از خرید، دسترسی به خدمات، جواز، مدت و شرایط را تأیید کنید.",
       "plans.timer.label": "زمان باقی‌مانده تخفیف",
-      "plans.timer.units": "روز  ·  ساعت  ·  دقیقه  ·  ثانیه"
+      "plans.timer.units": "روز  ·  ساعت  ·  دقیقه  ·  ثانیه",
+      "contact.page.eyebrow": "برای کمک در کنار شما هستیم",
+      "contact.page.title": "با تیم MONUXO در تماس شوید",
+      "contact.page.description": "درباره پلن‌ها، راه‌اندازی، پشتیبانی و همکاری با ما گفتگو کنید.",
+      "contact.page.quick": "راه تماس را انتخاب کنید",
+      "contact.page.form": "درخواست خود را بفرستید",
+      "contact.page.back": "بازگشت به خانه",
+      "contact.page.topic": "در چه زمینه‌ای کمک کنیم؟",
+      "contact.page.topic.general": "پرسش عمومی",
+      "contact.page.topic.plans": "پلن‌های اشتراک",
+      "contact.page.topic.support": "پشتیبانی فنی",
+      "contact.page.topic.partnership": "همکاری",
+      "contact.page.info": "کابل افغانستان",
+      "contact.page.note": "ایمیل یا واتساپ با پیش‌نویس باز می‌شود. هیچ پیامی بدون تأیید شما ارسال نمی‌شود.",
+      "contact.page.emailAction": "نوشتن ایمیل"
     },
     "ps": {
       "email.title": "امتحان شول د برېښنالیک ملاتړ",
@@ -771,7 +798,7 @@
       "value.4": "له ملاتړ سره مستقیمه اړیکه",
       "statement.title": "د ورځنیو سوداګریزو چارو لپاره په پاملرنې جوړ شوی",
       "statement.body": "د پلور، زېرمو، پېرودنو او مالي ریکارډونو د تنظیم لپاره روښانه او اسانه لاره، له ساده لارښوونو سره.",
-      "guide.page.eyebrow": "د UBMS د زده‌کړې مرکز",
+      "guide.page.eyebrow": "د MONUXO د زده‌کړې مرکز",
       "guide.page.title": "د سیستم لارښود",
       "guide.page.body": "لاندې د ویډیوګانو لېست یا جلا ویډیوګانې وګورئ. که اړتیا وي، ویډیو په یوټیوب کې پرانیزئ.",
       "guide.page.playerTitle": "د ویډیوګانو بشپړ لېست وګورئ",
@@ -787,7 +814,7 @@
       "guide.title": "جلا ویډیويي لارښودونه",
       "guide.body": "د کارونې ګام په ګام ویډیوګانې وګورئ. ویډیو همدلته چالان کړئ یا یې په یوټیوب کې پرانیزئ.",
       "guide.empty.title": "لارښود ویډیوګانې به ژر خپرې شي",
-      "guide.empty.body": "کله چې د UBMS رسمي ویډیوګانې په یوټیوب کې خپرې شي، دلته به ښکاره شي.",
+      "guide.empty.body": "کله چې د MONUXO رسمي ویډیوګانې په یوټیوب کې خپرې شي، دلته به ښکاره شي.",
       "guide.search": "د لارښود ویډیوګانو لټون",
       "guide.clear": "فلټرونه پاک کړئ",
       "guide.video": "ویډیو",
@@ -809,19 +836,19 @@
       "nav.features": "ځانګړنې",
       "nav.how": "د کار پیل",
       "nav.contact": "اړیکه",
-      "nav.download": "UBMS ترلاسه کړئ",
+      "nav.download": "MONUXO ترلاسه کړئ",
       "nav.menu": "غورنۍ پرانیزئ",
       "nav.language": "د وېبپاڼې ژبه",
       "header.support": "واټساپ",
-      "brand.subtitle": "د سوداګرۍ مدیریت",
+      "brand.subtitle": "Manage Smart. Grow Beyond.",
       "hero.eyebrow": "د سوداګرۍ اسانه او منظم مدیریت",
       "hero.title1": "پلور، زېرمه او مالي چارې.",
       "hero.title2": "ټول په یوه منظم سیستم کې.",
-      "hero.body": "پلور، زېرمه، پېرود او مالي چارې په یوه روښانه کاري چاپېریال کې اداره کړئ. UBMS درسره مرسته کوي چې ورځنۍ چارې په دفتر او د تګ راتګ پر مهال منظمې وساتئ.",
+      "hero.body": "پلور، زېرمه، پېرود او مالي چارې په یوه روښانه کاري چاپېریال کې اداره کړئ. MONUXO درسره مرسته کوي چې ورځنۍ چارې په دفتر او د تګ راتګ پر مهال منظمې وساتئ.",
       "hero.primary": "ډاونلوډونه وګورئ",
       "hero.secondary": "د سیسټم لارښود وګورئ",
       "hero.preview": "د اپ نمونوي بڼه ده، ژوندی حساب نه دی",
-      "hero.imagelabel": "د UBMS د کمپیوټر او موبایل د ډشبورډ نمونوي انځور",
+      "hero.imagelabel": "د MONUXO د کمپیوټر او موبایل د ډشبورډ نمونوي انځور",
       "hero.trust1": "وېنډوز او مک",
       "hero.trust2": "انډرایډ او آی‌او‌اس",
       "hero.trust3": "انګلیسي · دري · پښتو",
@@ -837,7 +864,7 @@
       "downloads.mac.desc": "مک اېپ سټور",
       "downloads.android.desc": "ګوګل پلی",
       "downloads.ios.desc": "اپل اېپ سټور",
-      "features.eyebrow": "ولې UBMS",
+      "features.eyebrow": "ولې MONUXO",
       "features.title": "لږې وسیلې، ډېر کار.",
       "features.body": "له لومړي پلور څخه د ورځې تر پای کتنې پورې، د سوداګرۍ مهمې برخې په یوه اسانه او منظم چاپېریال کې سره ونښلوئ.",
       "features.1.title": "پلور او بېلونه",
@@ -858,8 +885,8 @@
       "how.3.title": "له پلورنځي څخه نصب کړئ",
       "how.3.body": "په خپله وسیله کې د پلورنځي د نصب لارښوونې تعقیب کړئ.",
       "contact.eyebrow": "اړیکه ونیسئ",
-      "contact.title": "د UBMS په اړه پوښتنه لرئ؟ مرسته درسره کوو.",
-      "contact.body": "د UBMS په اړه د پوښتنو لپاره، له موږ سره د برېښنالیک یا واټساپ له لارې اړیکه ونیسئ.",
+      "contact.title": "د MONUXO په اړه پوښتنه لرئ؟ مرسته درسره کوو.",
+      "contact.body": "د MONUXO په اړه د پوښتنو لپاره، له موږ سره د برېښنالیک یا واټساپ له لارې اړیکه ونیسئ.",
       "contact.email": "د برېښنالیک مرسته",
       "contact.email.send": "د برېښنالیک له لارې لېږل",
       "contact.whatsapp": "د واټساپ مرسته",
@@ -877,7 +904,7 @@
       "footer.copyright": "ټول حقوق خوندي دي.",
       "common.backtotop": "بېرته پورته",
       "common.error": "لینک پرانیستل نه شو. مهرباني وکړئ بیا هڅه وکړئ.",
-      "downloads.notice": "دا لینکونه د ښودل شوو اپلېکېشنونو اصلي پاڼو ته ځي، د UBMS نصب کوونکي نه دي.",
+      "downloads.notice": "دا لینکونه د ښودل شوو اپلېکېشنونو اصلي پاڼو ته ځي، د MONUXO نصب کوونکي نه دي.",
       "store.open": "اپلېکېشن وګورئ",
       "store.windows": "Windows Media Player",
       "store.macos": "djay - DJ App & AI Mixer",
@@ -889,7 +916,7 @@
       "footer.address": "افغانستان کابل",
       "nav.plans": "پلانونه",
       "plans.eyebrow": "روښانه او اسانه بیې",
-      "plans.title": "خپل مناسب UBMS پلان غوره کړئ",
+      "plans.title": "خپل مناسب MONUXO پلان غوره کړئ",
       "plans.description": "د خپلې سوداګرۍ لپاره پلان وټاکئ. ټولې بیې او ځانګړنې هر وخت بدلولی شئ.",
       "plans.included": "شاملې ځانګړنې",
       "plans.save": "سپما",
@@ -897,7 +924,21 @@
       "plans.enquiryMessage": "سلام، د دې پلان په اړه معلومات غواړم:",
       "plans.disclaimer": "ځانګړنې بېلګې دي. له پېرود مخکې د خدمتونو شتون، جواز، موده او شرایط تایید کړئ.",
       "plans.timer.label": "د تخفیف پاتې وخت",
-      "plans.timer.units": "ورځې  ·  ساعتونه  ·  دقیقې  ·  ثانیې"
+      "plans.timer.units": "ورځې  ·  ساعتونه  ·  دقیقې  ·  ثانیې",
+      "contact.page.eyebrow": "موږ د مرستې لپاره دلته یو",
+      "contact.page.title": "د MONUXO له ټیم سره اړیکه ونیسئ",
+      "contact.page.description": "د پلانونو، پیل، ملاتړ او همکارۍ په اړه راسره خبرې وکړئ.",
+      "contact.page.quick": "د اړیکې لاره وټاکئ",
+      "contact.page.form": "خپله پوښتنه ولېږئ",
+      "contact.page.back": "بېرته کورپاڼې ته",
+      "contact.page.topic": "په څه کې مرسته وکړو؟",
+      "contact.page.topic.general": "عمومي پوښتنه",
+      "contact.page.topic.plans": "د ګډون پلانونه",
+      "contact.page.topic.support": "تخنیکي ملاتړ",
+      "contact.page.topic.partnership": "همکاري",
+      "contact.page.info": "افغانستان کابل",
+      "contact.page.note": "برېښنالیک یا واټساپ کې مسوده پرانیستل کېږي؛ ستاسو له تایید پرته پیغام نه لېږل کېږي.",
+      "contact.page.emailAction": "برېښنالیک ولیکئ"
     }
   },
   "subscriptions": {
@@ -909,9 +950,9 @@
         "enabled": true,
         "featured": false,
         "name": {
-          "en": "UBMS Core Plan",
-          "ps": "د UBMS اساسي پلان",
-          "fa": "پلن اساسی UBMS"
+          "en": "MONUXO Core Plan",
+          "ps": "د MONUXO اساسي پلان",
+          "fa": "پلن اساسی MONUXO"
         },
         "description": {
           "en": "Flexible business tools. Confirm the exact scope and billing terms with our team.",
@@ -948,7 +989,7 @@
             "fa": "پشتیبانی ایمیلی"
           }
         ],
-        "actionUrl": "https://play.google.com/store/apps/details?id=com.audixa.videoaudioextractor",
+        "actionUrl": "",
         "yearly": {
           "en": "Yearly",
           "ps": "کلنی",
@@ -969,9 +1010,9 @@
         "enabled": true,
         "featured": true,
         "name": {
-          "en": "UBMS Professional Plan",
-          "ps": "د UBMS مسلکي پلان",
-          "fa": "پلن حرفه‌ای UBMS"
+          "en": "MONUXO Professional Plan",
+          "ps": "د MONUXO مسلکي پلان",
+          "fa": "پلن حرفه‌ای MONUXO"
         },
         "description": {
           "en": "Flexible business tools. Confirm the exact scope and billing terms with our team.",
@@ -1012,7 +1053,7 @@
             "fa": "پشتیبانی اولویت‌دار"
           }
         ],
-        "actionUrl": "https://play.google.com/store/apps/details?id=com.shiragha.kankor.exam",
+        "actionUrl": "",
         "yearly": {
           "en": "Yearly",
           "ps": "کلنی",
@@ -1033,9 +1074,9 @@
         "enabled": true,
         "featured": false,
         "name": {
-          "en": "UBMS Enterprise Plan",
-          "ps": "د UBMS تصدۍ پلان",
-          "fa": "پلن سازمانی UBMS"
+          "en": "MONUXO Enterprise Plan",
+          "ps": "د MONUXO تصدۍ پلان",
+          "fa": "پلن سازمانی MONUXO"
         },
         "description": {
           "en": "Flexible business tools. Confirm the exact scope and billing terms with our team.",
@@ -1072,7 +1113,7 @@
             "fa": "مشاوره اختصاصی شروع کار"
           }
         ],
-        "actionUrl": "https://play.google.com/store/apps/dev?id=6253129961567685727",
+        "actionUrl": "",
         "yearly": {
           "en": "Yearly",
           "ps": "کلنی",
