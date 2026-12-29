@@ -2,25 +2,26 @@
   "schemaVersion": 1,
   "branding": {
     "companyName": "MONUXO",
-    "logoUrl": "",
+    "logoUrl": "https://play-lh.googleusercontent.com/GtKFl3vJWFZ_EbBrOhFjHSMlawFX5Vo4p1vFqH69HwCWFYeg7_okE7Ez2PUwPENpyaI0Taubat8aXEVt78gPTw=w480-h960-rw",
     "overviewImageUrl": "https://media.wired.com/photos/6aaaec53c53df60b4a3e7eb4/3:2/w_1920,c_limit/The-Top-New-Features-in-Apple%E2%80%99s-macOS-27-Golden-Gate.jpg",
     "siteTitle": "MONUXO | Manage Smart. Grow Beyond.",
     "platformIconUrls": {
-      "windows": "",
-      "macos": "",
-      "android": "",
-      "ios": ""
+      "windows": null,
+      "macos": null,
+      "android": null,
+      "ios": null
     },
     "overviewImageUrls": [
       "https://media.wired.com/photos/6aaaec53c53df60b4a3e7eb4/3:2/w_1920,c_limit/The-Top-New-Features-in-Apple%E2%80%99s-macOS-27-Golden-Gate.jpg"
     ],
-    "subtitle": "Manage Smart. Grow Beyond."
+    "subtitle": "Manage Smart. Grow Beyond.",
+    "bannerLabel": "ERP"
   },
   "contact": {
     "email": "shiraghaappstore@gmail.com",
     "phone": "",
     "whatsapp": "0749337531",
-    "whatsappIconUrl": ""
+    "whatsappIconUrl": null
   },
   "downloads": {
     "android": "https://play.google.com/store/apps/details?id=com.musicplayer.mp3player.songsplayer",
