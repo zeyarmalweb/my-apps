@@ -981,7 +981,9 @@
       "contact.page.topic.partnership": "Partnership",
       "contact.page.info": "Kabul, Afghanistan",
       "contact.page.note": "We open your email app or WhatsApp with a draft. Nothing is sent without your confirmation.",
-      "contact.page.emailAction": "Compose email"
+      "contact.page.emailAction": "Compose email",
+      "common.refresh": "Refresh",
+      "footer.social": "Follow MONUXO"
     },
     "fa": {
       "email.title": "پشتیبانی ایمیلی",
@@ -1149,7 +1151,9 @@
       "contact.page.topic.partnership": "همکاری",
       "contact.page.info": "کابل افغانستان",
       "contact.page.note": "ایمیل یا واتساپ با پیش‌نویس باز می‌شود. هیچ پیامی بدون تأیید شما ارسال نمی‌شود.",
-      "contact.page.emailAction": "نوشتن ایمیل"
+      "contact.page.emailAction": "نوشتن ایمیل",
+      "common.refresh": "تازه‌سازی",
+      "footer.social": "موناکسو را دنبال کنید"
     },
     "ps": {
       "email.title": "د برېښنالیک ملاتړ",
@@ -1317,7 +1321,9 @@
       "contact.page.topic.partnership": "همکاري",
       "contact.page.info": "افغانستان کابل",
       "contact.page.note": "برېښنالیک یا واټساپ کې مسوده پرانیستل کېږي؛ ستاسو له تایید پرته پیغام نه لېږل کېږي.",
-      "contact.page.emailAction": "برېښنالیک ولیکئ"
+      "contact.page.emailAction": "برېښنالیک ولیکئ",
+      "common.refresh": "تازه کول",
+      "footer.social": "موناکسو تعقیب کړئ"
     },
     "zh": {
       "email.title": "邮件支持",
@@ -1485,7 +1491,9 @@
       "contact.page.topic.partnership": "合作机会",
       "contact.page.info": "阿富汗，喀布尔",
       "contact.page.note": "将打开电子邮件应用或 WhatsApp 草稿；未经确认不会发送任何内容。",
-      "contact.page.emailAction": "撰写邮件"
+      "contact.page.emailAction": "撰写邮件",
+      "common.refresh": "刷新",
+      "footer.social": "关注 MONUXO"
     },
     "hi": {
       "email.title": "ईमेल सहायता",
@@ -1653,7 +1661,9 @@
       "contact.page.topic.partnership": "साझेदारी",
       "contact.page.info": "काबुल, अफ़ग़ानिस्तान",
       "contact.page.note": "आपका ईमेल ऐप या WhatsApp एक मसौदा खोलेगा। आपकी पुष्टि के बिना कुछ नहीं भेजा जाएगा।",
-      "contact.page.emailAction": "ईमेल लिखें"
+      "contact.page.emailAction": "ईमेल लिखें",
+      "common.refresh": "रीफ़्रेश",
+      "footer.social": "MONUXO को फ़ॉलो करें"
     },
     "es": {
       "email.title": "Asistencia por correo",
@@ -1821,7 +1831,9 @@
       "contact.page.topic.partnership": "Colaboraciones",
       "contact.page.info": "Kabul, Afganistán",
       "contact.page.note": "Abriremos un borrador en tu correo o WhatsApp. No se enviará nada sin tu confirmación.",
-      "contact.page.emailAction": "Redactar correo"
+      "contact.page.emailAction": "Redactar correo",
+      "common.refresh": "Actualizar",
+      "footer.social": "Sigue a MONUXO"
     },
     "ar": {
       "email.title": "الدعم عبر البريد الإلكتروني",
@@ -1989,7 +2001,9 @@
       "contact.page.topic.partnership": "الشراكات",
       "contact.page.info": "كابول، أفغانستان",
       "contact.page.note": "سنفتح مسودة في البريد أو واتساب. لن يُرسل شيء دون تأكيدك.",
-      "contact.page.emailAction": "كتابة بريد إلكتروني"
+      "contact.page.emailAction": "كتابة بريد إلكتروني",
+      "common.refresh": "تحديث",
+      "footer.social": "تابع MONUXO"
     },
     "de": {
       "email.title": "E-Mail-Support",
@@ -2157,7 +2171,9 @@
       "contact.page.topic.partnership": "Partnerschaft",
       "contact.page.info": "Kabul, Afghanistan",
       "contact.page.note": "Wir öffnen einen Entwurf in Ihrer E-Mail-App oder in WhatsApp. Ohne Bestätigung wird nichts gesendet.",
-      "contact.page.emailAction": "E-Mail verfassen"
+      "contact.page.emailAction": "E-Mail verfassen",
+      "common.refresh": "Aktualisieren",
+      "footer.social": "MONUXO folgen"
     },
     "fr": {
       "email.title": "Assistance par e-mail",
@@ -2325,7 +2341,9 @@
       "contact.page.topic.partnership": "Partenariat",
       "contact.page.info": "Kaboul, Afghanistan",
       "contact.page.note": "Un brouillon s'ouvrira dans votre messagerie ou WhatsApp. Rien ne sera envoyé sans confirmation.",
-      "contact.page.emailAction": "Rédiger un e-mail"
+      "contact.page.emailAction": "Rédiger un e-mail",
+      "common.refresh": "Actualiser",
+      "footer.social": "Suivez MONUXO"
     },
     "bn": {
       "email.title": "ইমেইল সহায়তা",
@@ -2493,7 +2511,9 @@
       "contact.page.topic.partnership": "অংশীদারিত্ব",
       "contact.page.info": "কাবুল, আফগানিস্তান",
       "contact.page.note": "ইমেইল অ্যাপ বা WhatsApp-এ খসড়া খুলবে। আপনার অনুমতি ছাড়া কিছু পাঠানো হবে না।",
-      "contact.page.emailAction": "ইমেইল লিখুন"
+      "contact.page.emailAction": "ইমেইল লিখুন",
+      "common.refresh": "রিফ্রেশ",
+      "footer.social": "MONUXO অনুসরণ করুন"
     }
   },
   "subscriptions": {
@@ -2881,5 +2901,13 @@
         }
       }
     ]
+  },
+  "socialMedia": {
+    "youtube": "https://www.youtube.com/@MONUXO-ERP",
+    "facebook": "https://www.youtube.com/@MONUXO-ERP",
+    "instagram": "https://www.youtube.com/@MONUXO-ERP",
+    "threads": "https://www.youtube.com/@MONUXO-ERP",
+    "x": "https://www.youtube.com/@MONUXO-ERP",
+    "tiktok": "https://www.youtube.com/@MONUXO-ERP"
   }
 }
