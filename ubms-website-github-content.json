@@ -983,7 +983,15 @@
       "contact.page.note": "We open your email app or WhatsApp with a draft. Nothing is sent without your confirmation.",
       "contact.page.emailAction": "Compose email",
       "common.refresh": "Refresh",
-      "footer.social": "Follow MONUXO"
+      "footer.social": "Follow MONUXO",
+      "legal.terms": "Terms & Conditions",
+      "legal.privacy": "Privacy Policy",
+      "legal.eyebrow": "LEGAL INFORMATION",
+      "legal.terms.intro": "Your use of MONUXO",
+      "legal.privacy.intro": "How MONUXO handles information",
+      "legal.back": "Back to home",
+      "legal.updated": "Last updated",
+      "legal.contact": "Contact us"
     },
     "fa": {
       "email.title": "پشتیبانی ایمیلی",
@@ -1153,7 +1161,15 @@
       "contact.page.note": "ایمیل یا واتساپ با پیش‌نویس باز می‌شود. هیچ پیامی بدون تأیید شما ارسال نمی‌شود.",
       "contact.page.emailAction": "نوشتن ایمیل",
       "common.refresh": "تازه‌سازی",
-      "footer.social": "موناکسو را دنبال کنید"
+      "footer.social": "موناکسو را دنبال کنید",
+      "legal.terms": "شرایط و ضوابط",
+      "legal.privacy": "سیاست حفظ حریم خصوصی",
+      "legal.eyebrow": "اطلاعات حقوقی",
+      "legal.terms.intro": "شرایط استفاده از MONUXO",
+      "legal.privacy.intro": "نحوه مدیریت اطلاعات در MONUXO",
+      "legal.back": "بازگشت به خانه",
+      "legal.updated": "آخرین به‌روزرسانی",
+      "legal.contact": "تماس با ما"
     },
     "ps": {
       "email.title": "د برېښنالیک ملاتړ",
@@ -1323,7 +1339,15 @@
       "contact.page.note": "برېښنالیک یا واټساپ کې مسوده پرانیستل کېږي؛ ستاسو له تایید پرته پیغام نه لېږل کېږي.",
       "contact.page.emailAction": "برېښنالیک ولیکئ",
       "common.refresh": "تازه کول",
-      "footer.social": "موناکسو تعقیب کړئ"
+      "footer.social": "موناکسو تعقیب کړئ",
+      "legal.terms": "شرطونه او شرایط",
+      "legal.privacy": "د محرمیت تګلاره",
+      "legal.eyebrow": "حقوقي معلومات",
+      "legal.terms.intro": "د MONUXO د کارونې شرایط",
+      "legal.privacy.intro": "MONUXO معلومات څنګه اداره کوي",
+      "legal.back": "کورپاڼې ته ستنېدل",
+      "legal.updated": "وروستی تازه کول",
+      "legal.contact": "له موږ سره اړیکه"
     },
     "zh": {
       "email.title": "邮件支持",
@@ -1493,7 +1517,15 @@
       "contact.page.note": "将打开电子邮件应用或 WhatsApp 草稿；未经确认不会发送任何内容。",
       "contact.page.emailAction": "撰写邮件",
       "common.refresh": "刷新",
-      "footer.social": "关注 MONUXO"
+      "footer.social": "关注 MONUXO",
+      "legal.terms": "条款与条件",
+      "legal.privacy": "隐私政策",
+      "legal.eyebrow": "法律信息",
+      "legal.terms.intro": "MONUXO 使用条款",
+      "legal.privacy.intro": "MONUXO 如何处理信息",
+      "legal.back": "返回首页",
+      "legal.updated": "最后更新",
+      "legal.contact": "联系我们"
     },
     "hi": {
       "email.title": "ईमेल सहायता",
@@ -1663,7 +1695,15 @@
       "contact.page.note": "आपका ईमेल ऐप या WhatsApp एक मसौदा खोलेगा। आपकी पुष्टि के बिना कुछ नहीं भेजा जाएगा।",
       "contact.page.emailAction": "ईमेल लिखें",
       "common.refresh": "रीफ़्रेश",
-      "footer.social": "MONUXO को फ़ॉलो करें"
+      "footer.social": "MONUXO को फ़ॉलो करें",
+      "legal.terms": "नियम एवं शर्तें",
+      "legal.privacy": "गोपनीयता नीति",
+      "legal.eyebrow": "कानूनी जानकारी",
+      "legal.terms.intro": "MONUXO के उपयोग की शर्तें",
+      "legal.privacy.intro": "MONUXO जानकारी कैसे संभालता है",
+      "legal.back": "मुखपृष्ठ पर वापस जाएँ",
+      "legal.updated": "अंतिम अपडेट",
+      "legal.contact": "संपर्क करें"
     },
     "es": {
       "email.title": "Asistencia por correo",
@@ -1833,7 +1873,15 @@
       "contact.page.note": "Abriremos un borrador en tu correo o WhatsApp. No se enviará nada sin tu confirmación.",
       "contact.page.emailAction": "Redactar correo",
       "common.refresh": "Actualizar",
-      "footer.social": "Sigue a MONUXO"
+      "footer.social": "Sigue a MONUXO",
+      "legal.terms": "Términos y condiciones",
+      "legal.privacy": "Política de privacidad",
+      "legal.eyebrow": "INFORMACIÓN LEGAL",
+      "legal.terms.intro": "Condiciones de uso de MONUXO",
+      "legal.privacy.intro": "Cómo trata MONUXO la información",
+      "legal.back": "Volver al inicio",
+      "legal.updated": "Última actualización",
+      "legal.contact": "Contáctenos"
     },
     "ar": {
       "email.title": "الدعم عبر البريد الإلكتروني",
@@ -2003,7 +2051,15 @@
       "contact.page.note": "سنفتح مسودة في البريد أو واتساب. لن يُرسل شيء دون تأكيدك.",
       "contact.page.emailAction": "كتابة بريد إلكتروني",
       "common.refresh": "تحديث",
-      "footer.social": "تابع MONUXO"
+      "footer.social": "تابع MONUXO",
+      "legal.terms": "الشروط والأحكام",
+      "legal.privacy": "سياسة الخصوصية",
+      "legal.eyebrow": "معلومات قانونية",
+      "legal.terms.intro": "شروط استخدام MONUXO",
+      "legal.privacy.intro": "كيفية تعامل MONUXO مع المعلومات",
+      "legal.back": "العودة للرئيسية",
+      "legal.updated": "آخر تحديث",
+      "legal.contact": "اتصل بنا"
     },
     "de": {
       "email.title": "E-Mail-Support",
@@ -2173,7 +2229,15 @@
       "contact.page.note": "Wir öffnen einen Entwurf in Ihrer E-Mail-App oder in WhatsApp. Ohne Bestätigung wird nichts gesendet.",
       "contact.page.emailAction": "E-Mail verfassen",
       "common.refresh": "Aktualisieren",
-      "footer.social": "MONUXO folgen"
+      "footer.social": "MONUXO folgen",
+      "legal.terms": "Allgemeine Geschäftsbedingungen",
+      "legal.privacy": "Datenschutzerklärung",
+      "legal.eyebrow": "RECHTLICHE INFORMATIONEN",
+      "legal.terms.intro": "Nutzungsbedingungen für MONUXO",
+      "legal.privacy.intro": "Umgang mit Informationen bei MONUXO",
+      "legal.back": "Zur Startseite",
+      "legal.updated": "Zuletzt aktualisiert",
+      "legal.contact": "Kontakt"
     },
     "fr": {
       "email.title": "Assistance par e-mail",
@@ -2343,7 +2407,15 @@
       "contact.page.note": "Un brouillon s'ouvrira dans votre messagerie ou WhatsApp. Rien ne sera envoyé sans confirmation.",
       "contact.page.emailAction": "Rédiger un e-mail",
       "common.refresh": "Actualiser",
-      "footer.social": "Suivez MONUXO"
+      "footer.social": "Suivez MONUXO",
+      "legal.terms": "Conditions générales",
+      "legal.privacy": "Politique de confidentialité",
+      "legal.eyebrow": "INFORMATIONS JURIDIQUES",
+      "legal.terms.intro": "Conditions d’utilisation de MONUXO",
+      "legal.privacy.intro": "Comment MONUXO traite les informations",
+      "legal.back": "Retour à l’accueil",
+      "legal.updated": "Dernière mise à jour",
+      "legal.contact": "Nous contacter"
     },
     "bn": {
       "email.title": "ইমেইল সহায়তা",
@@ -2513,7 +2585,15 @@
       "contact.page.note": "ইমেইল অ্যাপ বা WhatsApp-এ খসড়া খুলবে। আপনার অনুমতি ছাড়া কিছু পাঠানো হবে না।",
       "contact.page.emailAction": "ইমেইল লিখুন",
       "common.refresh": "রিফ্রেশ",
-      "footer.social": "MONUXO অনুসরণ করুন"
+      "footer.social": "MONUXO অনুসরণ করুন",
+      "legal.terms": "শর্তাবলি",
+      "legal.privacy": "গোপনীয়তা নীতি",
+      "legal.eyebrow": "আইনি তথ্য",
+      "legal.terms.intro": "MONUXO ব্যবহারের শর্ত",
+      "legal.privacy.intro": "MONUXO কীভাবে তথ্য পরিচালনা করে",
+      "legal.back": "হোমপেজে ফিরুন",
+      "legal.updated": "সর্বশেষ হালনাগাদ",
+      "legal.contact": "যোগাযোগ করুন"
     }
   },
   "subscriptions": {
@@ -2903,11 +2983,260 @@
     ]
   },
   "socialMedia": {
-    "youtube": "https://www.youtube.com/@MONUXO-ERP",
-    "facebook": "https://www.youtube.com/@MONUXO-ERP",
-    "instagram": "https://www.youtube.com/@MONUXO-ERP",
-    "threads": "https://www.youtube.com/@MONUXO-ERP",
-    "x": "https://www.youtube.com/@MONUXO-ERP",
-    "tiktok": "https://www.youtube.com/@MONUXO-ERP"
+    "youtube": null,
+    "facebook": null,
+    "instagram": null,
+    "threads": null,
+    "x": null,
+    "tiktok": null
+  },
+  "legal": {
+    "effectiveDate": null,
+    "terms": {
+      "sections": [
+        {
+          "title": {
+            "en": "Service and scope",
+            "fa": "خدمات و محدوده",
+            "ps": "خدمتونه او د کارونې ساحه",
+            "zh": "服务与范围",
+            "hi": "सेवा और दायरा",
+            "es": "Servicio y alcance",
+            "ar": "الخدمة والنطاق",
+            "de": "Leistung und Umfang",
+            "fr": "Service et portée",
+            "bn": "সেবা ও পরিধি"
+          },
+          "body": {
+            "en": "MONUXO provides business-management software tools for activities such as sales, stock, purchases, reporting and finance. Available functionality depends on your selected plan, product version and agreed services. Information on this website is descriptive and does not itself guarantee a specific feature."
+          }
+        },
+        {
+          "title": {
+            "en": "Accounts and responsible use",
+            "fa": "حساب‌ها و استفاده مسئولانه",
+            "ps": "حسابونه او مسئولانه کارونه",
+            "zh": "账户与负责任的使用",
+            "hi": "खाते और जिम्मेदार उपयोग",
+            "es": "Cuentas y uso responsable",
+            "ar": "الحسابات والاستخدام المسؤول",
+            "de": "Konten und verantwortliche Nutzung",
+            "fr": "Comptes et utilisation responsable",
+            "bn": "অ্যাকাউন্ট ও দায়িত্বশীল ব্যবহার"
+          },
+          "body": {
+            "en": "You are responsible for the accuracy of information entered into MONUXO, managing access permissions, maintaining secure credentials and using the service lawfully. Do not attempt to interfere with the operation or security of the service."
+          }
+        },
+        {
+          "title": {
+            "en": "Plans, pricing and renewals",
+            "fa": "پلن‌ها، قیمت‌گذاری و تمدید",
+            "ps": "پلانونه، بیې او نوي کول",
+            "zh": "套餐、价格与续订",
+            "hi": "योजनाएँ, मूल्य और नवीनीकरण",
+            "es": "Planes, precios y renovaciones",
+            "ar": "الخطط والأسعار والتجديد",
+            "de": "Tarife, Preise und Verlängerungen",
+            "fr": "Offres, tarifs et renouvellement",
+            "bn": "প্ল্যান, মূল্য ও নবায়ন"
+          },
+          "body": {
+            "en": "Prices, discounts, included features and promotions shown on the website may change. Confirm the applicable billing period, taxes, payment method, renewal terms and cancellation conditions with MONUXO before purchasing. A countdown is promotional information, not a binding guarantee."
+          }
+        },
+        {
+          "title": {
+            "en": "Business records and backups",
+            "fa": "سوابق تجارتی و نسخه پشتیبان",
+            "ps": "سوداګریز ریکارډونه او بیک اپ",
+            "zh": "业务记录与备份",
+            "hi": "व्यावसायिक रिकॉर्ड और बैकअप",
+            "es": "Registros y copias de seguridad",
+            "ar": "السجلات التجارية والنسخ الاحتياطي",
+            "de": "Geschäftsunterlagen und Sicherungen",
+            "fr": "Documents professionnels et sauvegardes",
+            "bn": "ব্যবসায়িক রেকর্ড ও ব্যাকআপ"
+          },
+          "body": {
+            "en": "You remain responsible for reviewing your business records and for maintaining appropriate backups and access controls. MONUXO is a management tool, not a substitute for professional accounting, tax or legal advice."
+          }
+        },
+        {
+          "title": {
+            "en": "Availability and changes",
+            "fa": "دسترسی و تغییرات",
+            "ps": "شتون او بدلونونه",
+            "zh": "可用性与变更",
+            "hi": "उपलब्धता और बदलाव",
+            "es": "Disponibilidad y cambios",
+            "ar": "التوافر والتغييرات",
+            "de": "Verfügbarkeit und Änderungen",
+            "fr": "Disponibilité et modifications",
+            "bn": "প্রাপ্যতা ও পরিবর্তন"
+          },
+          "body": {
+            "en": "Software updates, maintenance, external services and network conditions can affect availability. We may change or discontinue features, subject to any specific written agreement you have with us."
+          }
+        },
+        {
+          "title": {
+            "en": "Intellectual property and third-party services",
+            "fa": "مالکیت فکری و خدمات دیگران",
+            "ps": "فکري ملکیت او درېیمګړي خدمتونه",
+            "zh": "知识产权及第三方服务",
+            "hi": "बौद्धिक संपदा और बाहरी सेवाएँ",
+            "es": "Propiedad intelectual y terceros",
+            "ar": "الملكية الفكرية وخدمات الأطراف الأخرى",
+            "de": "Geistiges Eigentum und Drittanbieter",
+            "fr": "Propriété intellectuelle et tiers",
+            "bn": "মেধাস্বত্ব ও তৃতীয় পক্ষের সেবা"
+          },
+          "body": {
+            "en": "MONUXO branding and software content are subject to applicable intellectual-property rights. Linked stores, video providers and social platforms have their own terms and policies."
+          }
+        },
+        {
+          "title": {
+            "en": "Support, disputes and updates",
+            "fa": "پشتیبانی، اختلافات و تغییرات",
+            "ps": "ملاتړ، اختلافات او تازه کول",
+            "zh": "支持、争议与更新",
+            "hi": "सहायता, विवाद और अपडेट",
+            "es": "Soporte, disputas y actualizaciones",
+            "ar": "الدعم والنزاعات والتحديثات",
+            "de": "Support, Streitfälle und Änderungen",
+            "fr": "Assistance, litiges et mises à jour",
+            "bn": "সহায়তা, বিরোধ ও আপডেট"
+          },
+          "body": {
+            "en": "For questions about a plan, service issue or these terms, contact MONUXO using the contact details on this website. Material changes to these terms should be published with a revised update date. Applicable law, refunds and dispute procedures depend on the agreement and jurisdiction and must be confirmed before sale."
+          }
+        }
+      ]
+    },
+    "privacy": {
+      "sections": [
+        {
+          "title": {
+            "en": "Who this notice covers",
+            "fa": "دامنه این اطلاعیه",
+            "ps": "د دې خبرتیا ساحه",
+            "zh": "本声明的适用范围",
+            "hi": "इस सूचना का दायरा",
+            "es": "Alcance del aviso",
+            "ar": "نطاق هذا الإشعار",
+            "de": "Geltungsbereich",
+            "fr": "Portée de cet avis",
+            "bn": "এই বিজ্ঞপ্তির পরিধি"
+          },
+          "body": {
+            "en": "This notice describes how the MONUXO website may handle information when you visit pages, use contact options or follow external links. Practices inside the MONUXO desktop and mobile products may differ and should be explained in their own product-specific notices."
+          }
+        },
+        {
+          "title": {
+            "en": "Information you provide",
+            "fa": "اطلاعاتی که ارائه می‌کنید",
+            "ps": "هغه معلومات چې ورکوئ",
+            "zh": "您提供的信息",
+            "hi": "आपके द्वारा दी गई जानकारी",
+            "es": "Datos que proporciona",
+            "ar": "المعلومات التي تقدمها",
+            "de": "Ihre bereitgestellten Daten",
+            "fr": "Informations fournies",
+            "bn": "আপনার দেওয়া তথ্য"
+          },
+          "body": {
+            "en": "If you contact us, you may provide your name, email address, message and other details you choose to share. If you use an external messaging or email provider, your information is also processed under that provider’s policies."
+          }
+        },
+        {
+          "title": {
+            "en": "Technical website information",
+            "fa": "اطلاعات فنی وب‌سایت",
+            "ps": "د وېبپاڼې تخنیکي معلومات",
+            "zh": "网站技术信息",
+            "hi": "वेबसाइट की तकनीकी जानकारी",
+            "es": "Datos técnicos del sitio",
+            "ar": "المعلومات التقنية للموقع",
+            "de": "Technische Website-Daten",
+            "fr": "Informations techniques du site",
+            "bn": "ওয়েবসাইটের প্রযুক্তিগত তথ্য"
+          },
+          "body": {
+            "en": "Hosting providers and browsers may process technical information, such as IP addresses, device details and request logs, to deliver and protect the website. Whether any analytics or non-essential cookies are used must be confirmed from the deployed website configuration."
+          }
+        },
+        {
+          "title": {
+            "en": "Why information is used",
+            "fa": "هدف استفاده از اطلاعات",
+            "ps": "د معلوماتو د کارونې موخې",
+            "zh": "信息的使用目的",
+            "hi": "जानकारी के उपयोग का उद्देश्य",
+            "es": "Finalidades del uso de datos",
+            "ar": "أغراض استخدام المعلومات",
+            "de": "Zwecke der Datenverwendung",
+            "fr": "Finalités du traitement",
+            "bn": "তথ্য ব্যবহারের উদ্দেশ্য"
+          },
+          "body": {
+            "en": "Information provided through support or enquiries is used to respond to requests, discuss services and manage communication. Any additional purpose, such as marketing, should be disclosed with an appropriate legal basis and relevant choices."
+          }
+        },
+        {
+          "title": {
+            "en": "External links and embedded content",
+            "fa": "لینک‌ها و محتوای بیرونی",
+            "ps": "بهرنۍ اړیکې او منځپانګه",
+            "zh": "外部链接和嵌入内容",
+            "hi": "बाहरी लिंक और सामग्री",
+            "es": "Enlaces y contenido externo",
+            "ar": "الروابط والمحتوى الخارجي",
+            "de": "Externe Links und Inhalte",
+            "fr": "Liens et contenus externes",
+            "bn": "বাহ্যিক লিংক ও কনটেন্ট"
+          },
+          "body": {
+            "en": "This site may load remote images and video content, and link to app stores and social-media websites. Those providers may collect data according to their own privacy notices. Review their terms before interacting with them."
+          }
+        },
+        {
+          "title": {
+            "en": "Security, retention and sharing",
+            "fa": "امنیت، نگهداری و اشتراک‌گذاری",
+            "ps": "امنیت، ساتنه او شریکول",
+            "zh": "安全、保留与共享",
+            "hi": "सुरक्षा, संग्रहण और साझाकरण",
+            "es": "Seguridad, conservación y cesión",
+            "ar": "الأمان والاحتفاظ والمشاركة",
+            "de": "Sicherheit, Aufbewahrung und Weitergabe",
+            "fr": "Sécurité, conservation et partage",
+            "bn": "নিরাপত্তা, সংরক্ষণ ও শেয়ার"
+          },
+          "body": {
+            "en": "Access to submitted information should be limited to authorized people and service providers. Actual retention periods, storage regions, security safeguards and sharing arrangements must be documented by the operator before publishing a definitive policy."
+          }
+        },
+        {
+          "title": {
+            "en": "Your requests and policy changes",
+            "fa": "حقوق شما و تغییرات سیاست",
+            "ps": "ستاسې غوښتنې او بدلونونه",
+            "zh": "您的请求与政策变更",
+            "hi": "आपके अनुरोध और नीति परिवर्तन",
+            "es": "Solicitudes y cambios en la política",
+            "ar": "طلباتك وتغييرات السياسة",
+            "de": "Ihre Anfragen und Änderungen",
+            "fr": "Vos demandes et évolutions",
+            "bn": "আপনার অনুরোধ ও নীতির পরিবর্তন"
+          },
+          "body": {
+            "en": "You may contact MONUXO using the website contact details to ask about information you submitted or available privacy rights. MONUXO should identify its legal operator, relevant jurisdiction, applicable rights, and the policy’s effective date before publication."
+          }
+        }
+      ]
+    }
   }
 }
